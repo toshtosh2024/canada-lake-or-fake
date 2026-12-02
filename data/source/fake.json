@@ -1,0 +1,925 @@
+[
+  {
+    "name": "Worthless Lake",
+    "ja": "無価値湖",
+    "category": "insult",
+    "rivals": [
+      "Useless Lake"
+    ]
+  },
+  {
+    "name": "Pointless Lake",
+    "ja": "無意味湖",
+    "category": "insult",
+    "rivals": [
+      "Useless Lake"
+    ]
+  },
+  {
+    "name": "Hopeless Lake",
+    "ja": "見込みなし湖",
+    "category": "mood",
+    "rivals": [
+      "Useless Lake",
+      "Misery Lake"
+    ]
+  },
+  {
+    "name": "Nonsense Lake",
+    "ja": "ナンセンス湖",
+    "category": "insult",
+    "rivals": [
+      "Odd Lake"
+    ]
+  },
+  {
+    "name": "Insane Lake",
+    "ja": "正気じゃない湖",
+    "category": "insult",
+    "rivals": [
+      "Crazy Lake"
+    ]
+  },
+  {
+    "name": "Oops Lake",
+    "ja": "おっと湖",
+    "category": "insult",
+    "rivals": [
+      "Mistake Lake",
+      "Blunder Lake"
+    ]
+  },
+  {
+    "name": "Whoops Lake",
+    "ja": "しまった湖",
+    "category": "insult",
+    "rivals": [
+      "Mistake Lake",
+      "Error Lake"
+    ]
+  },
+  {
+    "name": "Fiasco Lake",
+    "ja": "大コケ湖",
+    "category": "insult",
+    "rivals": [
+      "Blunder Lake"
+    ]
+  },
+  {
+    "name": "Flop Lake",
+    "ja": "スベった湖",
+    "category": "insult",
+    "rivals": [
+      "Dud Lake"
+    ]
+  },
+  {
+    "name": "Darn Lake",
+    "ja": "くそっ（控えめ）湖",
+    "category": "insult",
+    "rivals": [
+      "Damn Lake",
+      "Heck Lake"
+    ]
+  },
+  {
+    "name": "Cheater Lake",
+    "ja": "ズル湖",
+    "category": "people",
+    "rivals": [
+      "Thief Lake",
+      "Outlaw Lake"
+    ]
+  },
+  {
+    "name": "Whatever Lake",
+    "ja": "どうでもいい湖",
+    "category": "pointer",
+    "rivals": [
+      "Okay Lake"
+    ]
+  },
+  {
+    "name": "Maybe Lake",
+    "ja": "たぶん湖",
+    "category": "pointer",
+    "rivals": [
+      "Okay Lake"
+    ]
+  },
+  {
+    "name": "Eh Lake",
+    "ja": "エー湖",
+    "category": "pointer",
+    "rivals": [
+      "Okay Lake",
+      "Haha Lake"
+    ]
+  },
+  {
+    "name": "Huh Lake",
+    "ja": "はぁ？湖",
+    "category": "pointer",
+    "rivals": [
+      "Haha Lake"
+    ]
+  },
+  {
+    "name": "Hoho Lake",
+    "ja": "ホホ湖",
+    "category": "pointer",
+    "rivals": [
+      "Haha Lake"
+    ]
+  },
+  {
+    "name": "Hehe Lake",
+    "ja": "へへ湖",
+    "category": "pointer",
+    "rivals": [
+      "Haha Lake"
+    ]
+  },
+  {
+    "name": "Who Lake",
+    "ja": "だれ湖",
+    "category": "pointer",
+    "rivals": [
+      "Where Lake"
+    ]
+  },
+  {
+    "name": "What Lake",
+    "ja": "なに湖",
+    "category": "pointer",
+    "rivals": [
+      "Where Lake"
+    ]
+  },
+  {
+    "name": "Nowhere Lake",
+    "ja": "どこでもない湖",
+    "category": "pointer",
+    "rivals": [
+      "Where Lake"
+    ]
+  },
+  {
+    "name": "Somewhere Lake",
+    "ja": "どこか湖",
+    "category": "pointer",
+    "rivals": [
+      "Where Lake"
+    ]
+  },
+  {
+    "name": "Goodbye Lake",
+    "ja": "グッバイ湖",
+    "category": "pointer",
+    "rivals": [
+      "Bye Lake",
+      "Farewell Lake"
+    ]
+  },
+  {
+    "name": "Hi Lake",
+    "ja": "ハイ湖",
+    "category": "pointer",
+    "rivals": [
+      "Hello Lake"
+    ]
+  },
+  {
+    "name": "Goodnight Lake",
+    "ja": "おやすみ湖",
+    "category": "pointer",
+    "rivals": [
+      "Sleepy Lake",
+      "Hello Lake"
+    ]
+  },
+  {
+    "name": "Thank You Lake",
+    "ja": "ありがとう湖",
+    "category": "pointer",
+    "rivals": [
+      "Welcome Lake"
+    ]
+  },
+  {
+    "name": "Next Lake",
+    "ja": "次の湖",
+    "category": "pointer",
+    "rivals": [
+      "Another Lake",
+      "Other Lake"
+    ]
+  },
+  {
+    "name": "Yet Another Lake",
+    "ja": "さらにもう一つの湖",
+    "category": "pointer",
+    "rivals": [
+      "And Another Lake",
+      "Another Lake"
+    ]
+  },
+  {
+    "name": "One More Lake",
+    "ja": "もう一個湖",
+    "category": "pointer",
+    "rivals": [
+      "And Another Lake"
+    ]
+  },
+  {
+    "name": "Still Another Lake",
+    "ja": "まだもう一つの湖",
+    "category": "pointer",
+    "rivals": [
+      "And Another Lake"
+    ]
+  },
+  {
+    "name": "Same Lake",
+    "ja": "同じ湖",
+    "category": "pointer",
+    "rivals": [
+      "This Lake",
+      "That Lake"
+    ]
+  },
+  {
+    "name": "Neither Lake",
+    "ja": "どっちでもない湖",
+    "category": "pointer",
+    "rivals": [
+      "This Lake",
+      "That Lake"
+    ]
+  },
+  {
+    "name": "Nobody Lake",
+    "ja": "だれもいない湖",
+    "category": "pointer",
+    "rivals": [
+      "Your Lake",
+      "My Lake"
+    ]
+  },
+  {
+    "name": "Finally Lake",
+    "ja": "やっと湖",
+    "category": "pointer",
+    "rivals": [
+      "Almost Lake"
+    ]
+  },
+  {
+    "name": "Answer Lake",
+    "ja": "答え湖",
+    "category": "mystery",
+    "rivals": [
+      "Question Lake",
+      "Riddle Lake"
+    ]
+  },
+  {
+    "name": "Nothing Lake",
+    "ja": "なにもない湖",
+    "category": "mystery",
+    "rivals": [
+      "Blank Lake"
+    ]
+  },
+  {
+    "name": "Empty Lake",
+    "ja": "からっぽ湖",
+    "category": "mystery",
+    "rivals": [
+      "Blank Lake"
+    ]
+  },
+  {
+    "name": "Untitled Lake",
+    "ja": "無題湖",
+    "category": "mystery",
+    "rivals": [
+      "Nameless Lake",
+      "No Name Lake"
+    ]
+  },
+  {
+    "name": "Generic Lake",
+    "ja": "汎用湖",
+    "category": "mystery",
+    "rivals": [
+      "Standard Lake"
+    ]
+  },
+  {
+    "name": "Typical Lake",
+    "ja": "典型的な湖",
+    "category": "mystery",
+    "rivals": [
+      "Standard Lake"
+    ]
+  },
+  {
+    "name": "Ordinary Lake",
+    "ja": "平凡湖",
+    "category": "mystery",
+    "rivals": [
+      "Standard Lake"
+    ]
+  },
+  {
+    "name": "Normal Lake",
+    "ja": "ノーマル湖",
+    "category": "mystery",
+    "rivals": [
+      "Standard Lake"
+    ]
+  },
+  {
+    "name": "Average Lake",
+    "ja": "平均的な湖",
+    "category": "mystery",
+    "rivals": [
+      "Standard Lake"
+    ]
+  },
+  {
+    "name": "Basic Lake",
+    "ja": "ベーシック湖",
+    "category": "mystery",
+    "rivals": [
+      "Standard Lake"
+    ]
+  },
+  {
+    "name": "Gloom Lake",
+    "ja": "憂うつ湖",
+    "category": "mood",
+    "rivals": [
+      "Misery Lake"
+    ]
+  },
+  {
+    "name": "Agony Lake",
+    "ja": "苦悶湖",
+    "category": "mood",
+    "rivals": [
+      "Misery Lake"
+    ]
+  },
+  {
+    "name": "Grumpy Lake",
+    "ja": "不機嫌湖",
+    "category": "mood",
+    "rivals": [
+      "Crying Lake"
+    ]
+  },
+  {
+    "name": "Grouch Lake",
+    "ja": "気むずかし屋湖",
+    "category": "mood",
+    "rivals": [
+      "Rude Lake"
+    ]
+  },
+  {
+    "name": "Cranky Lake",
+    "ja": "イライラ湖",
+    "category": "mood",
+    "rivals": [
+      "Rude Lake"
+    ]
+  },
+  {
+    "name": "Smelly Lake",
+    "ja": "におう湖",
+    "category": "mood",
+    "rivals": [
+      "Stinky Lake",
+      "Rotten Lake"
+    ]
+  },
+  {
+    "name": "Giggle Lake",
+    "ja": "くすくす湖",
+    "category": "mood",
+    "rivals": [
+      "Laughing Lake",
+      "Tickle Lake"
+    ]
+  },
+  {
+    "name": "Weeping Lake",
+    "ja": "すすり泣き湖",
+    "category": "mood",
+    "rivals": [
+      "Crying Lake"
+    ]
+  },
+  {
+    "name": "Starving Lake",
+    "ja": "飢え死に湖",
+    "category": "mood",
+    "rivals": [
+      "Hungry Lake"
+    ]
+  },
+  {
+    "name": "Sweaty Lake",
+    "ja": "汗だく湖",
+    "category": "mood",
+    "rivals": [
+      "Thirsty Lake"
+    ]
+  },
+  {
+    "name": "Snore Lake",
+    "ja": "いびき湖",
+    "category": "mood",
+    "rivals": [
+      "Sleepy Lake"
+    ]
+  },
+  {
+    "name": "Yawn Lake",
+    "ja": "あくび湖",
+    "category": "mood",
+    "rivals": [
+      "Sleepy Lake"
+    ]
+  },
+  {
+    "name": "Snooze Lake",
+    "ja": "二度寝湖",
+    "category": "mood",
+    "rivals": [
+      "Sleepy Lake",
+      "Pillow Lake"
+    ]
+  },
+  {
+    "name": "Kissing Lake",
+    "ja": "キス湖",
+    "category": "mood",
+    "rivals": [
+      "Tickle Lake"
+    ]
+  },
+  {
+    "name": "Bankrupt Lake",
+    "ja": "破産湖",
+    "category": "mood",
+    "rivals": [
+      "Broke Lake",
+      "Poverty Lake"
+    ]
+  },
+  {
+    "name": "Payday Lake",
+    "ja": "給料日湖",
+    "category": "people",
+    "rivals": [
+      "Broke Lake",
+      "Tax Lake"
+    ]
+  },
+  {
+    "name": "Navel Lake",
+    "ja": "おへそ湖",
+    "category": "body",
+    "rivals": [
+      "Guts Lake"
+    ]
+  },
+  {
+    "name": "Armpit Lake",
+    "ja": "わきの下湖",
+    "category": "body",
+    "rivals": [
+      "Ankle Lake"
+    ]
+  },
+  {
+    "name": "Snot Lake",
+    "ja": "鼻水湖",
+    "category": "body",
+    "rivals": [
+      "Eyebrow Lake"
+    ]
+  },
+  {
+    "name": "Burp Lake",
+    "ja": "げっぷ湖",
+    "category": "body",
+    "rivals": [
+      "Guts Lake"
+    ]
+  },
+  {
+    "name": "Hiccup Lake",
+    "ja": "しゃっくり湖",
+    "category": "body",
+    "rivals": [
+      "Guts Lake"
+    ]
+  },
+  {
+    "name": "Sneeze Lake",
+    "ja": "くしゃみ湖",
+    "category": "body",
+    "rivals": [
+      "Beard Lake"
+    ]
+  },
+  {
+    "name": "Wet Feet Lake",
+    "ja": "足びしょ湖",
+    "category": "body",
+    "rivals": [
+      "Toe Lake"
+    ]
+  },
+  {
+    "name": "Cabbage Lake",
+    "ja": "キャベツ湖",
+    "category": "food",
+    "rivals": [
+      "Turnip Lake"
+    ]
+  },
+  {
+    "name": "Cookie Lake",
+    "ja": "クッキー湖",
+    "category": "food",
+    "rivals": [
+      "Doughnut Lake"
+    ]
+  },
+  {
+    "name": "Cheese Lake",
+    "ja": "チーズ湖",
+    "category": "food",
+    "rivals": [
+      "Butter Lake"
+    ]
+  },
+  {
+    "name": "Spaghetti Lake",
+    "ja": "スパゲッティ湖",
+    "category": "food",
+    "rivals": [
+      "Sausage Lake"
+    ]
+  },
+  {
+    "name": "Pizza Lake",
+    "ja": "ピザ湖",
+    "category": "food",
+    "rivals": [
+      "Pie Lake"
+    ]
+  },
+  {
+    "name": "Waffle Lake",
+    "ja": "ワッフル湖",
+    "category": "food",
+    "rivals": [
+      "Pancake Lake"
+    ]
+  },
+  {
+    "name": "Muffin Lake",
+    "ja": "マフィン湖",
+    "category": "food",
+    "rivals": [
+      "Doughnut Lake"
+    ]
+  },
+  {
+    "name": "Breakfast Lake",
+    "ja": "朝ごはん湖",
+    "category": "food",
+    "rivals": [
+      "Lunch Lake",
+      "Dinner Lake"
+    ]
+  },
+  {
+    "name": "Supper Lake",
+    "ja": "夕ごはん湖",
+    "category": "food",
+    "rivals": [
+      "Dinner Lake"
+    ]
+  },
+  {
+    "name": "Brunch Lake",
+    "ja": "ブランチ湖",
+    "category": "food",
+    "rivals": [
+      "Lunch Lake"
+    ]
+  },
+  {
+    "name": "Leftover Lake",
+    "ja": "残り物湖",
+    "category": "food",
+    "rivals": [
+      "Porridge Lake"
+    ]
+  },
+  {
+    "name": "Hangover Lake",
+    "ja": "二日酔い湖",
+    "category": "drink",
+    "rivals": [
+      "Whiskey Lake",
+      "Beer Lake"
+    ]
+  },
+  {
+    "name": "Drunken Moose Lake",
+    "ja": "酔っぱらいムース湖",
+    "category": "drink",
+    "rivals": [
+      "Whiskey Lake",
+      "Gin Lake"
+    ]
+  },
+  {
+    "name": "Toilet Lake",
+    "ja": "トイレ湖",
+    "category": "stuff",
+    "rivals": [
+      "Diaper Lake"
+    ]
+  },
+  {
+    "name": "Underwear Lake",
+    "ja": "下着湖",
+    "category": "stuff",
+    "rivals": [
+      "Pants Lake"
+    ]
+  },
+  {
+    "name": "Underpants Lake",
+    "ja": "パンツ湖",
+    "category": "stuff",
+    "rivals": [
+      "Pants Lake"
+    ]
+  },
+  {
+    "name": "Pyjama Lake",
+    "ja": "パジャマ湖",
+    "category": "stuff",
+    "rivals": [
+      "Pillow Lake",
+      "Blanket Lake"
+    ]
+  },
+  {
+    "name": "Necktie Lake",
+    "ja": "ネクタイ湖",
+    "category": "stuff",
+    "rivals": [
+      "Sock Lake"
+    ]
+  },
+  {
+    "name": "Rubber Boot Lake",
+    "ja": "長ぐつ湖",
+    "category": "stuff",
+    "rivals": [
+      "Sock Lake"
+    ]
+  },
+  {
+    "name": "Teacup Lake",
+    "ja": "ティーカップ湖",
+    "category": "stuff",
+    "rivals": [
+      "Teapot Lake",
+      "Mug Lake"
+    ]
+  },
+  {
+    "name": "Toaster Lake",
+    "ja": "トースター湖",
+    "category": "stuff",
+    "rivals": [
+      "Frying Pan Lake"
+    ]
+  },
+  {
+    "name": "Fridge Lake",
+    "ja": "冷蔵庫湖",
+    "category": "stuff",
+    "rivals": [
+      "Frying Pan Lake"
+    ]
+  },
+  {
+    "name": "Lost Paddle Lake",
+    "ja": "なくしたパドル湖",
+    "category": "stuff",
+    "rivals": [
+      "Broken Paddle Lake"
+    ]
+  },
+  {
+    "name": "No Paddle Lake",
+    "ja": "パドルなし湖",
+    "category": "stuff",
+    "rivals": [
+      "Broken Paddle Lake"
+    ]
+  },
+  {
+    "name": "Leaky Canoe Lake",
+    "ja": "水もれカヌー湖",
+    "category": "stuff",
+    "rivals": [
+      "Broken Paddle Lake"
+    ]
+  },
+  {
+    "name": "Tippy Canoe Lake",
+    "ja": "ぐらぐらカヌー湖",
+    "category": "stuff",
+    "rivals": [
+      "Broken Paddle Lake"
+    ]
+  },
+  {
+    "name": "Loonie Lake",
+    "ja": "1ドル硬貨湖",
+    "category": "people",
+    "rivals": [
+      "Tax Lake",
+      "Broke Lake"
+    ]
+  },
+  {
+    "name": "Toonie Lake",
+    "ja": "2ドル硬貨湖",
+    "category": "people",
+    "rivals": [
+      "Tax Lake",
+      "Broke Lake"
+    ]
+  },
+  {
+    "name": "Wednesday Lake",
+    "ja": "水曜日湖",
+    "category": "calendar",
+    "rivals": [
+      "Tuesday Lake",
+      "Friday Lake"
+    ]
+  },
+  {
+    "name": "Thursday Lake",
+    "ja": "木曜日湖",
+    "category": "calendar",
+    "rivals": [
+      "Friday Lake",
+      "Monday Lake"
+    ]
+  },
+  {
+    "name": "Halloween Lake",
+    "ja": "ハロウィン湖",
+    "category": "calendar",
+    "rivals": [
+      "Christmas Lake",
+      "Easter Lake"
+    ]
+  },
+  {
+    "name": "Eggnog Lake",
+    "ja": "エッグノッグ湖",
+    "category": "calendar",
+    "rivals": [
+      "Christmas Lake",
+      "Santa Lake"
+    ]
+  },
+  {
+    "name": "Vacation Lake",
+    "ja": "バカンス湖",
+    "category": "calendar",
+    "rivals": [
+      "Holiday Lake"
+    ]
+  },
+  {
+    "name": "Overtime Lake",
+    "ja": "残業湖",
+    "category": "people",
+    "rivals": [
+      "Monday Lake"
+    ]
+  },
+  {
+    "name": "Homework Lake",
+    "ja": "宿題湖",
+    "category": "people",
+    "rivals": [
+      "Puzzle Lake"
+    ]
+  },
+  {
+    "name": "Dentist Lake",
+    "ja": "歯医者さん湖",
+    "category": "people",
+    "rivals": [
+      "Doctor Lake"
+    ]
+  },
+  {
+    "name": "Lawyer Lake",
+    "ja": "弁護士湖",
+    "category": "people",
+    "rivals": [
+      "Banker Lake"
+    ]
+  },
+  {
+    "name": "Teacher Lake",
+    "ja": "先生湖",
+    "category": "people",
+    "rivals": [
+      "Doctor Lake"
+    ]
+  },
+  {
+    "name": "Nurse Lake",
+    "ja": "看護師湖",
+    "category": "people",
+    "rivals": [
+      "Doctor Lake"
+    ]
+  },
+  {
+    "name": "Hooray Lake",
+    "ja": "バンザイ湖",
+    "category": "fantasy",
+    "rivals": [
+      "Eureka Lake",
+      "Bingo Lake"
+    ]
+  },
+  {
+    "name": "Curse Lake",
+    "ja": "のろい湖",
+    "category": "fantasy",
+    "rivals": [
+      "Jinx Lake",
+      "Unlucky Lake"
+    ]
+  },
+  {
+    "name": "Unicorn Lake",
+    "ja": "ユニコーン湖",
+    "category": "fantasy",
+    "rivals": [
+      "Dragon Lake",
+      "Wizard Lake"
+    ]
+  },
+  {
+    "name": "Zombie Lake",
+    "ja": "ゾンビ湖",
+    "category": "spooky",
+    "rivals": [
+      "Dead Man Lake",
+      "Skull Lake"
+    ]
+  },
+  {
+    "name": "Many Fish Lake",
+    "ja": "魚いっぱい湖",
+    "category": "stuff",
+    "rivals": [
+      "Pekwachnamaykoskwaskwaypinwanik Lake"
+    ]
+  },
+  {
+    "name": "Fishless Lake",
+    "ja": "魚いない湖",
+    "category": "stuff",
+    "rivals": [
+      "Pekwachnamaykoskwaskwaypinwanik Lake"
+    ]
+  }
+]

@@ -1,0 +1,88 @@
+[
+  {
+    "id": "series",
+    "prompt": "オンタリオ州に This Lake と That Lake、BC州に Another Lake。では Another Lake のすぐ隣にある実在の湖は？",
+    "ask": "real",
+    "options": ["And Another Lake", "Yet Another Lake", "One More Lake", "Still Another Lake"],
+    "explain": "And Another Lake は Another Lake の約450m隣。どちらも1991年12月13日に名前が決まりました。"
+  },
+  {
+    "id": "weekday",
+    "prompt": "カナダには「曜日の名前の湖」がたくさん。存在しないのはどれ？",
+    "ask": "fake",
+    "options": ["Monday Lake", "Tuesday Lake", "Thursday Lake", "Friday Lake"],
+    "explain": "月・火・金・土・日曜日湖は実在。なぜか水曜日湖と木曜日湖だけ見つかりません。"
+  },
+  {
+    "id": "greeting",
+    "prompt": "あいさつの湖。架空なのはどれ？",
+    "ask": "fake",
+    "options": ["Hello Lake", "Bye Lake", "Farewell Lake", "Goodbye Lake"],
+    "explain": "Hello も Bye も Farewell もあるのに、Goodbye Lake は登録されていません。"
+  },
+  {
+    "id": "meal",
+    "prompt": "食事の湖。実在するのはどれ？",
+    "ask": "real",
+    "options": ["Breakfast Lake", "Lunch Lake", "Supper Lake", "Brunch Lake"],
+    "explain": "Lunch Lake と Dinner Lake は実在。朝ごはんとブランチは抜きのようです。"
+  },
+  {
+    "id": "drinks",
+    "prompt": "お酒の湖。架空なのはどれ？",
+    "ask": "fake",
+    "options": ["Whiskey Lake", "Gin Lake", "Rum Lake", "Hangover Lake"],
+    "explain": "Whiskey・Gin・Beer・Rum Lake はすべて実在。二日酔い湖だけはありません。"
+  },
+  {
+    "id": "holiday",
+    "prompt": "行事の湖。架空なのはどれ？",
+    "ask": "fake",
+    "options": ["Christmas Lake", "Easter Lake", "Valentine Lake", "Halloween Lake"],
+    "explain": "クリスマス・イースター・バレンタインは実在。ハロウィン湖はありません。"
+  },
+  {
+    "id": "jobs",
+    "prompt": "職業の湖。実在するのはどれ？",
+    "ask": "real",
+    "options": ["Dentist Lake", "Lawyer Lake", "Teacher Lake", "Banker Lake"],
+    "explain": "Banker Lake と Doctor Lake は実在。歯医者・弁護士・先生の湖はありません。"
+  },
+  {
+    "id": "canadian",
+    "prompt": "カナダっぽい言葉の湖。実在するのはどれ？",
+    "ask": "real",
+    "options": ["Okay Lake", "Eh Lake", "Thank You Lake", "Loonie Lake"],
+    "explain": "Okay Lake（BC州）は実在。「eh」も1ドル硬貨「Loonie」も湖にはなっていません。"
+  },
+  {
+    "id": "laugh",
+    "prompt": "笑い声の湖。実在するのはどれ？",
+    "ask": "real",
+    "options": ["Haha Lake", "Hoho Lake", "Hehe Lake"],
+    "explain": "Haha Lake（BC州）だけが実在します。"
+  },
+  {
+    "id": "baldwig",
+    "prompt": "オンタリオ州の Bald Lake（ハゲ湖）と Wig Lake（カツラ湖）。実在するのは？",
+    "ask": "custom",
+    "options": ["両方とも実在", "Bald Lake だけ実在", "Wig Lake だけ実在", "両方とも架空"],
+    "answerIndex": 0,
+    "refs": ["Bald Lake", "Wig Lake"],
+    "explain": "どちらもオンタリオ州に実在。ハゲ湖とカツラ湖が同じ州にあります。"
+  },
+  {
+    "id": "spelling",
+    "prompt": "カナダで最も長い地名とされる湖。正しい綴りはどれ？",
+    "ask": "custom",
+    "options": [
+      "Pekwachnamaykoskwaskwaypinwanik Lake",
+      "Pekwachnamaykosquaskwaypinwanik Lake",
+      "Pekwachnamaykoskwaskwaipinwanik Lake",
+      "Pekwachnemaykoskwaskwaypinwanik Lake"
+    ],
+    "answerIndex": 0,
+    "refs": ["Pekwachnamaykoskwaskwaypinwanik Lake"],
+    "explain": "マニトバ州の湖。クリー語で「野生のマスを釣り針で釣る場所」という意味と伝えられます。"
+  }
+]

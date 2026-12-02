@@ -1,0 +1,811 @@
+[
+  {
+    "name": "This Lake",
+    "ja": "この湖",
+    "category": "pointer",
+    "cgndbId": "FCVUT",
+    "note": "同じオンタリオ州の That Lake とは約450km離れている。"
+  },
+  {
+    "name": "That Lake",
+    "ja": "あの湖",
+    "category": "pointer",
+    "cgndbId": "FCVPD",
+    "note": "同じオンタリオ州の This Lake とは約450km離れている。"
+  },
+  {
+    "name": "Another Lake",
+    "ja": "もう一つの湖",
+    "category": "pointer",
+    "cgndbId": "JDDHH",
+    "note": "約450m隣に And Another Lake があり、同じ1991年12月13日に名前が決まった。"
+  },
+  {
+    "name": "And Another Lake",
+    "ja": "そしてもう一つの湖",
+    "category": "pointer",
+    "cgndbId": "JDDHI",
+    "note": "Another Lake の約450m隣にあり、同じ1991年12月13日に名前が決まった。"
+  },
+  {
+    "name": "Other Lake",
+    "ja": "ほかの湖",
+    "category": "pointer",
+    "cgndbId": "GCCDH"
+  },
+  {
+    "name": "Where Lake",
+    "ja": "どこ湖",
+    "category": "pointer",
+    "cgndbId": "FDCVF"
+  },
+  {
+    "name": "My Lake",
+    "ja": "わたしの湖",
+    "category": "pointer",
+    "cgndbId": "FDLKR"
+  },
+  {
+    "name": "Your Lake",
+    "ja": "あなたの湖",
+    "category": "pointer",
+    "cgndbId": "FDFYK"
+  },
+  {
+    "name": "Okay Lake",
+    "ja": "オッケー湖",
+    "category": "pointer",
+    "cgndbId": "JBGAB"
+  },
+  {
+    "name": "Almost Lake",
+    "ja": "ほぼ湖",
+    "category": "pointer",
+    "cgndbId": "KAACZ"
+  },
+  {
+    "name": "Hello Lake",
+    "ja": "ハロー湖",
+    "category": "pointer",
+    "cgndbId": "GAKQP"
+  },
+  {
+    "name": "Bye Lake",
+    "ja": "バイバイ湖",
+    "category": "pointer",
+    "cgndbId": "FANMU"
+  },
+  {
+    "name": "Farewell Lake",
+    "ja": "さらば湖",
+    "category": "pointer",
+    "cgndbId": "HABGD"
+  },
+  {
+    "name": "Welcome Lake",
+    "ja": "ようこそ湖",
+    "category": "pointer",
+    "cgndbId": "FDBXO"
+  },
+  {
+    "name": "Haha Lake",
+    "ja": "ハハ湖（笑）",
+    "category": "pointer",
+    "cgndbId": "JCJVX"
+  },
+  {
+    "name": "Hurry Lake",
+    "ja": "いそげ湖",
+    "category": "pointer",
+    "cgndbId": "HAFTW"
+  },
+  {
+    "name": "Stupid Lake",
+    "ja": "バカ湖",
+    "category": "insult",
+    "cgndbId": "GBAWC"
+  },
+  {
+    "name": "Useless Lake",
+    "ja": "役立たず湖",
+    "category": "insult",
+    "cgndbId": "JCKMW"
+  },
+  {
+    "name": "Dummy Lake",
+    "ja": "おバカ湖",
+    "category": "insult",
+    "cgndbId": "FBAIQ"
+  },
+  {
+    "name": "Fool Lake",
+    "ja": "まぬけ湖",
+    "category": "insult",
+    "cgndbId": "FENXL"
+  },
+  {
+    "name": "Crazy Lake",
+    "ja": "クレイジー湖",
+    "category": "insult",
+    "cgndbId": "JAISS"
+  },
+  {
+    "name": "Wrong Lake",
+    "ja": "まちがい湖",
+    "category": "insult",
+    "cgndbId": "GBEPO"
+  },
+  {
+    "name": "Mistake Lake",
+    "ja": "ミス湖",
+    "category": "insult",
+    "cgndbId": "GARNV"
+  },
+  {
+    "name": "Blunder Lake",
+    "ja": "大失敗湖",
+    "category": "insult",
+    "cgndbId": "FAKHY"
+  },
+  {
+    "name": "Error Lake",
+    "ja": "エラー湖",
+    "category": "insult",
+    "cgndbId": "IADAG"
+  },
+  {
+    "name": "Bad Lake",
+    "ja": "ダメ湖",
+    "category": "insult",
+    "cgndbId": "FEGEF"
+  },
+  {
+    "name": "Rude Lake",
+    "ja": "失礼な湖",
+    "category": "insult",
+    "cgndbId": "HAJJH"
+  },
+  {
+    "name": "Damn Lake",
+    "ja": "ちくしょう湖",
+    "category": "insult",
+    "cgndbId": "FAVFU"
+  },
+  {
+    "name": "Heck Lake",
+    "ja": "ちぇっ湖",
+    "category": "insult",
+    "cgndbId": "FBMWB"
+  },
+  {
+    "name": "Dud Lake",
+    "ja": "ハズレ湖",
+    "category": "insult",
+    "cgndbId": "FBADZ"
+  },
+  {
+    "name": "Odd Lake",
+    "ja": "変な湖",
+    "category": "insult",
+    "cgndbId": "FAXUH"
+  },
+  {
+    "name": "Disappointment Lake",
+    "ja": "がっかり湖",
+    "category": "mood",
+    "cgndbId": "LAGKQ"
+  },
+  {
+    "name": "Misery Lake",
+    "ja": "みじめ湖",
+    "category": "mood",
+    "cgndbId": "JBRGV"
+  },
+  {
+    "name": "Unlucky Lake",
+    "ja": "ツイてない湖",
+    "category": "mood",
+    "cgndbId": "HAMOE"
+  },
+  {
+    "name": "Broke Lake",
+    "ja": "金欠湖",
+    "category": "mood",
+    "cgndbId": "FALVI"
+  },
+  {
+    "name": "Poverty Lake",
+    "ja": "貧乏湖",
+    "category": "mood",
+    "cgndbId": "FCIGD"
+  },
+  {
+    "name": "Hungry Lake",
+    "ja": "はらぺこ湖",
+    "category": "mood",
+    "cgndbId": "FBPNA"
+  },
+  {
+    "name": "Thirsty Lake",
+    "ja": "のどカラカラ湖",
+    "category": "mood",
+    "cgndbId": "JCDIM"
+  },
+  {
+    "name": "Lonely Lake",
+    "ja": "さびしい湖",
+    "category": "mood",
+    "cgndbId": "FCAFM"
+  },
+  {
+    "name": "Sleepy Lake",
+    "ja": "ねむい湖",
+    "category": "mood",
+    "cgndbId": "FCPBN"
+  },
+  {
+    "name": "Lazy Lake",
+    "ja": "なまけ者湖",
+    "category": "mood",
+    "cgndbId": "JAXMD"
+  },
+  {
+    "name": "Crying Lake",
+    "ja": "泣いてる湖",
+    "category": "mood",
+    "cgndbId": "GAFYB"
+  },
+  {
+    "name": "Laughing Lake",
+    "ja": "笑ってる湖",
+    "category": "mood",
+    "cgndbId": "FBWNH"
+  },
+  {
+    "name": "Tickle Lake",
+    "ja": "くすぐり湖",
+    "category": "mood",
+    "cgndbId": "FCWHX"
+  },
+  {
+    "name": "Stinky Lake",
+    "ja": "くさい湖",
+    "category": "mood",
+    "cgndbId": "GBAOR"
+  },
+  {
+    "name": "Rotten Lake",
+    "ja": "くさった湖",
+    "category": "mood",
+    "cgndbId": "FCMKA"
+  },
+  {
+    "name": "Dirty Lake",
+    "ja": "きたない湖",
+    "category": "mood",
+    "cgndbId": "GAGQB"
+  },
+  {
+    "name": "Lumpy Lake",
+    "ja": "でこぼこ湖",
+    "category": "mood",
+    "cgndbId": "JDETJ"
+  },
+  {
+    "name": "Nameless Lake",
+    "ja": "名無し湖",
+    "category": "mystery",
+    "cgndbId": "HAQVQ"
+  },
+  {
+    "name": "No Name Lake",
+    "ja": "名前なし湖",
+    "category": "mystery",
+    "cgndbId": "FDSGC"
+  },
+  {
+    "name": "Blank Lake",
+    "ja": "空欄湖",
+    "category": "mystery",
+    "cgndbId": "GADAB"
+  },
+  {
+    "name": "Unknown Lake",
+    "ja": "不明湖",
+    "category": "mystery",
+    "cgndbId": "DAMFE"
+  },
+  {
+    "name": "Forgotten Lake",
+    "ja": "忘れられた湖",
+    "category": "mystery",
+    "cgndbId": "FBEVL"
+  },
+  {
+    "name": "Standard Lake",
+    "ja": "標準湖",
+    "category": "mystery",
+    "cgndbId": "FCRXD"
+  },
+  {
+    "name": "Mystery Lake",
+    "ja": "ミステリー湖",
+    "category": "mystery",
+    "cgndbId": "CBAZV"
+  },
+  {
+    "name": "Puzzle Lake",
+    "ja": "パズル湖",
+    "category": "mystery",
+    "cgndbId": "HAQSA"
+  },
+  {
+    "name": "Riddle Lake",
+    "ja": "なぞなぞ湖",
+    "category": "mystery",
+    "cgndbId": "GBUNE"
+  },
+  {
+    "name": "Question Lake",
+    "ja": "質問湖",
+    "category": "mystery",
+    "cgndbId": "FCJCH"
+  },
+  {
+    "name": "Secret Lake",
+    "ja": "ひみつ湖",
+    "category": "mystery",
+    "cgndbId": "CBHZR"
+  },
+  {
+    "name": "Lac Sans Nom",
+    "ja": "名前のない湖（フランス語）",
+    "category": "mystery",
+    "cgndbId": "EIBPL"
+  },
+  {
+    "name": "Big Ass Lake",
+    "ja": "デカいケツ湖",
+    "category": "body",
+    "cgndbId": "CACXC"
+  },
+  {
+    "name": "Buttocks Lake",
+    "ja": "おしり湖",
+    "category": "body",
+    "cgndbId": "GAEBR"
+  },
+  {
+    "name": "Crotch Lake",
+    "ja": "股（またぐら）湖",
+    "category": "body",
+    "cgndbId": "FAUOQ"
+  },
+  {
+    "name": "Eyebrow Lake",
+    "ja": "まゆげ湖",
+    "category": "body",
+    "cgndbId": "HAIQU"
+  },
+  {
+    "name": "Beard Lake",
+    "ja": "あごひげ湖",
+    "category": "body",
+    "cgndbId": "JBOMP"
+  },
+  {
+    "name": "Bald Lake",
+    "ja": "ハゲ湖",
+    "category": "body",
+    "cgndbId": "FAELO"
+  },
+  {
+    "name": "Wig Lake",
+    "ja": "カツラ湖",
+    "category": "body",
+    "cgndbId": "FDDPL"
+  },
+  {
+    "name": "Brain Lake",
+    "ja": "脳みそ湖",
+    "category": "body",
+    "cgndbId": "FALIA"
+  },
+  {
+    "name": "Guts Lake",
+    "ja": "はらわた湖",
+    "category": "body",
+    "cgndbId": "HAEIM"
+  },
+  {
+    "name": "Toe Lake",
+    "ja": "つま先湖",
+    "category": "body",
+    "cgndbId": "FCWRD"
+  },
+  {
+    "name": "Ankle Lake",
+    "ja": "足首湖",
+    "category": "body",
+    "cgndbId": "GAAUW"
+  },
+  {
+    "name": "Liver Lake",
+    "ja": "肝臓湖",
+    "category": "body",
+    "cgndbId": "FBZWU"
+  },
+  {
+    "name": "Kidney Lake",
+    "ja": "腎臓湖",
+    "category": "body",
+    "cgndbId": "IAETA"
+  },
+  {
+    "name": "Pickle Lake",
+    "ja": "ピクルス湖",
+    "category": "food",
+    "cgndbId": "FAYIB"
+  },
+  {
+    "name": "Bacon Lake",
+    "ja": "ベーコン湖",
+    "category": "food",
+    "cgndbId": "FEGDC"
+  },
+  {
+    "name": "Pancake Lake",
+    "ja": "パンケーキ湖",
+    "category": "food",
+    "cgndbId": "FDRDL"
+  },
+  {
+    "name": "Sausage Lake",
+    "ja": "ソーセージ湖",
+    "category": "food",
+    "cgndbId": "FEAUE"
+  },
+  {
+    "name": "Porridge Lake",
+    "ja": "おかゆ湖",
+    "category": "food",
+    "cgndbId": "FCHUS"
+  },
+  {
+    "name": "Doughnut Lake",
+    "ja": "ドーナツ湖",
+    "category": "food",
+    "cgndbId": "FAZMP"
+  },
+  {
+    "name": "Gravy Lake",
+    "ja": "グレイビーソース湖",
+    "category": "food",
+    "cgndbId": "FBJLJ"
+  },
+  {
+    "name": "Ketchup Lake",
+    "ja": "ケチャップ湖",
+    "category": "food",
+    "cgndbId": "FBUFD"
+  },
+  {
+    "name": "Mustard Lake",
+    "ja": "マスタード湖",
+    "category": "food",
+    "cgndbId": "LAQIF"
+  },
+  {
+    "name": "Jelly Lake",
+    "ja": "ゼリー湖",
+    "category": "food",
+    "cgndbId": "GALYN"
+  },
+  {
+    "name": "Banana Lake",
+    "ja": "バナナ湖",
+    "category": "food",
+    "cgndbId": "FAESH"
+  },
+  {
+    "name": "Turnip Lake",
+    "ja": "カブ湖",
+    "category": "food",
+    "cgndbId": "FCYCJ"
+  },
+  {
+    "name": "Butter Lake",
+    "ja": "バター湖",
+    "category": "food",
+    "cgndbId": "FANKW"
+  },
+  {
+    "name": "Jam Lake",
+    "ja": "ジャム湖",
+    "category": "food",
+    "cgndbId": "FBRIE"
+  },
+  {
+    "name": "Pie Lake",
+    "ja": "パイ湖",
+    "category": "food",
+    "cgndbId": "FDQHZ"
+  },
+  {
+    "name": "Lunch Lake",
+    "ja": "ランチ湖",
+    "category": "food",
+    "cgndbId": "JCASI"
+  },
+  {
+    "name": "Dinner Lake",
+    "ja": "ディナー湖",
+    "category": "food",
+    "cgndbId": "FAWUA"
+  },
+  {
+    "name": "Whiskey Lake",
+    "ja": "ウイスキー湖",
+    "category": "drink",
+    "cgndbId": "FDCXA"
+  },
+  {
+    "name": "Gin Lake",
+    "ja": "ジン湖",
+    "category": "drink",
+    "cgndbId": "FBHMF"
+  },
+  {
+    "name": "Beer Lake",
+    "ja": "ビール湖",
+    "category": "drink",
+    "cgndbId": "FAGRR"
+  },
+  {
+    "name": "Rum Lake",
+    "ja": "ラム酒湖",
+    "category": "drink",
+    "cgndbId": "CBGTI"
+  },
+  {
+    "name": "Diaper Lake",
+    "ja": "おむつ湖",
+    "category": "stuff",
+    "cgndbId": "IASTD"
+  },
+  {
+    "name": "Pants Lake",
+    "ja": "ズボン湖",
+    "category": "stuff",
+    "cgndbId": "FDREO"
+  },
+  {
+    "name": "Sock Lake",
+    "ja": "くつした湖",
+    "category": "stuff",
+    "cgndbId": "GAZSP"
+  },
+  {
+    "name": "Teapot Lake",
+    "ja": "ティーポット湖",
+    "category": "stuff",
+    "cgndbId": "LAXQX"
+  },
+  {
+    "name": "Frying Pan Lake",
+    "ja": "フライパン湖",
+    "category": "stuff",
+    "cgndbId": "CANFM"
+  },
+  {
+    "name": "Pillow Lake",
+    "ja": "まくら湖",
+    "category": "stuff",
+    "cgndbId": "HAHMR"
+  },
+  {
+    "name": "Blanket Lake",
+    "ja": "毛布湖",
+    "category": "stuff",
+    "cgndbId": "FEERE"
+  },
+  {
+    "name": "Mug Lake",
+    "ja": "マグカップ湖",
+    "category": "stuff",
+    "cgndbId": "FAYFK"
+  },
+  {
+    "name": "Broken Paddle Lake",
+    "ja": "折れたパドル湖",
+    "category": "stuff",
+    "cgndbId": "FALVK"
+  },
+  {
+    "name": "Monday Lake",
+    "ja": "月曜日湖",
+    "category": "calendar",
+    "cgndbId": "FDVLN"
+  },
+  {
+    "name": "Tuesday Lake",
+    "ja": "火曜日湖",
+    "category": "calendar",
+    "cgndbId": "FCXWM"
+  },
+  {
+    "name": "Friday Lake",
+    "ja": "金曜日湖",
+    "category": "calendar",
+    "cgndbId": "JAIBB"
+  },
+  {
+    "name": "Saturday Lake",
+    "ja": "土曜日湖",
+    "category": "calendar",
+    "cgndbId": "JBEPP"
+  },
+  {
+    "name": "Sunday Lake",
+    "ja": "日曜日湖",
+    "category": "calendar",
+    "cgndbId": "CBLBW"
+  },
+  {
+    "name": "Birthday Lake",
+    "ja": "誕生日湖",
+    "category": "calendar",
+    "cgndbId": "FAIVL"
+  },
+  {
+    "name": "Christmas Lake",
+    "ja": "クリスマス湖",
+    "category": "calendar",
+    "cgndbId": "GAEZL"
+  },
+  {
+    "name": "New Year Lake",
+    "ja": "新年湖",
+    "category": "calendar",
+    "cgndbId": "JCBPO"
+  },
+  {
+    "name": "Easter Lake",
+    "ja": "イースター湖",
+    "category": "calendar",
+    "cgndbId": "JACIL"
+  },
+  {
+    "name": "Valentine Lake",
+    "ja": "バレンタイン湖",
+    "category": "calendar",
+    "cgndbId": "FCZKS"
+  },
+  {
+    "name": "Holiday Lake",
+    "ja": "休日湖",
+    "category": "calendar",
+    "cgndbId": "JBFBH"
+  },
+  {
+    "name": "Santa Lake",
+    "ja": "サンタ湖",
+    "category": "calendar",
+    "cgndbId": "FEAQT"
+  },
+  {
+    "name": "Snowman Lake",
+    "ja": "雪だるま湖",
+    "category": "calendar",
+    "cgndbId": "JBMUG"
+  },
+  {
+    "name": "Tax Lake",
+    "ja": "税金湖",
+    "category": "people",
+    "cgndbId": "FCVBE"
+  },
+  {
+    "name": "Doctor Lake",
+    "ja": "お医者さん湖",
+    "category": "people",
+    "cgndbId": "FAWZU"
+  },
+  {
+    "name": "Banker Lake",
+    "ja": "銀行員湖",
+    "category": "people",
+    "cgndbId": "FAETO"
+  },
+  {
+    "name": "Thief Lake",
+    "ja": "どろぼう湖",
+    "category": "people",
+    "cgndbId": "CBLPL"
+  },
+  {
+    "name": "Outlaw Lake",
+    "ja": "ならず者湖",
+    "category": "people",
+    "cgndbId": "GBGRG"
+  },
+  {
+    "name": "Wizard Lake",
+    "ja": "魔法使い湖",
+    "category": "fantasy",
+    "cgndbId": "FDEPF"
+  },
+  {
+    "name": "Dragon Lake",
+    "ja": "ドラゴン湖",
+    "category": "fantasy",
+    "cgndbId": "HARIT"
+  },
+  {
+    "name": "Rocket Lake",
+    "ja": "ロケット湖",
+    "category": "fantasy",
+    "cgndbId": "FCLME"
+  },
+  {
+    "name": "Bingo Lake",
+    "ja": "ビンゴ湖",
+    "category": "fantasy",
+    "cgndbId": "IAGDR"
+  },
+  {
+    "name": "Jackpot Lake",
+    "ja": "大当たり湖",
+    "category": "fantasy",
+    "cgndbId": "HABET"
+  },
+  {
+    "name": "Jinx Lake",
+    "ja": "ジンクス湖",
+    "category": "fantasy",
+    "cgndbId": "FBRWE"
+  },
+  {
+    "name": "Eureka Lake",
+    "ja": "ひらめいた！湖",
+    "category": "fantasy",
+    "cgndbId": "CALKO"
+  },
+  {
+    "name": "Man Drowned Himself Lake",
+    "ja": "男が身を投げた湖",
+    "category": "spooky",
+    "cgndbId": "LAOUU"
+  },
+  {
+    "name": "Dead Man Lake",
+    "ja": "死人湖",
+    "category": "spooky",
+    "cgndbId": "GAGGG"
+  },
+  {
+    "name": "Hell Lake",
+    "ja": "地獄湖",
+    "category": "spooky",
+    "cgndbId": "CAQCW"
+  },
+  {
+    "name": "Skull Lake",
+    "ja": "ドクロ湖",
+    "category": "spooky",
+    "cgndbId": "CBIXJ"
+  },
+  {
+    "name": "Old Wives Lake",
+    "ja": "老婆たちの湖",
+    "category": "spooky",
+    "cgndbId": "HANDX"
+  },
+  {
+    "name": "Pekwachnamaykoskwaskwaypinwanik Lake",
+    "ja": "野生のマスを釣り針で釣る場所（クリー語）",
+    "category": "long",
+    "cgndbId": "GAVFK",
+    "note": "31文字。カナダで最も長い地名とされる。クリー語で「野生のマスを釣り針で釣る場所」という意味と伝えられる。"
+  }
+]
