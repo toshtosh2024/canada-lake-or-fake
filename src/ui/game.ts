@@ -74,13 +74,14 @@ export function startGame(daily: boolean, restart: () => void) {
       const card = el('article', 'lake-card');
       card.append(lakeName(q.lake.name), el('p', '', '直訳：' + q.lake.ja));
       app.append(card);
-      if (!answered) {
+      if (answered) card.append(stamp(q.isReal ? 'real' : 'fake'));
+      else {
         enableSwipe(card, real => choose(Number(real)));
         if (hint && index === 0) app.append(el('p', 'hint', '→ 右スワイプで実在 ／ ← 左スワイプでフェイク（ボタンでもOK）'));
         dock.append(button('✗ フェイク', () => tapAnswer(0), 'btn negative'), button('✓ 実在', () => tapAnswer(1), 'btn positive'));
       }
     } else {
-      const choices = el('div', answered ? 'choices' : 'choices choice-dock');
+      const choices = el('div', 'choices');
       const spelling = q.type === 'special' && q.special.id === 'spelling';
       if (spelling) app.append(el('p', '', '直訳：' + questionEntries(q)[0].ja));
       q.options.forEach((option, i) => {
@@ -95,7 +96,12 @@ export function startGame(daily: boolean, restart: () => void) {
           if (l) fact = 'id' in l ? '✓ 実在 · ' + provinceLabel(l.province) : '✗ 架空';
           else if (spelling) fact = '✗ 架空（綴り違い）';
           b.append(el('span', 'meta', fact + (i === q.answerIndex ? ' ／ 正答' : '') + (i === selected ? ' ／ あなたの回答' : '')));
-          b.classList.toggle('correct-choice', i === q.answerIndex);
+          if (i === q.answerIndex) {
+            b.classList.add('correct-choice');
+            b.append(stamp(l ? ('id' in l ? 'real' : 'fake') : 'correct'));
+          } else if (i === selected) {
+            b.classList.add('wrong-choice');
+          }
         }
         choices.append(b);
       });
@@ -110,7 +116,6 @@ export function startGame(daily: boolean, restart: () => void) {
       dock.append(button(index === 9 ? '結果を見る' : '次へ', () => next(), 'btn primary'));
       reveal.tabIndex = -1;
       reveal.focus({ preventScroll: true });
-      reveal.scrollIntoView({ block: 'nearest' });
     }
     if (dock.childElementCount) app.append(dock);
     activeKeys = event => {
@@ -134,7 +139,7 @@ function evidence(q: Question, box: HTMLElement) {
     const ask = q.type === 'special' ? q.special.ask : q.type === 'pickReal' ? 'real' : 'fake';
     if (ask !== 'custom') {
       const answer = questionEntries(q)[q.answerIndex];
-      box.append(stamp(ask === 'real'), summary(answer));
+      box.append(summary(answer));
     }
     if (q.type === 'special') {
       box.append(el('p', 'note', q.special.explain));
@@ -143,7 +148,6 @@ function evidence(q: Question, box: HTMLElement) {
     return;
   }
   const l = q.lake;
-  box.append(stamp(q.isReal));
   if ('id' in l) { box.append(details(l)); return; }
   box.append(el('p', '', 'カナダ地名データベースに該当なし（' + data.verifiedAt + ' 時点）'));
   if (l.rivals.length) box.append(el('h3', '', 'でも、こっちは実在'));
@@ -152,8 +156,10 @@ function evidence(q: Question, box: HTMLElement) {
   l.nearMisses.slice(0, 2).forEach(n => box.append(el('p', '', n.name + '（' + featureLabel(n.concise) + '・' + provinceLabel(n.province) + '）は実在')));
 }
 
-function stamp(real: boolean) {
-  const mark = el('div', 'stamp' + (real ? '' : ' fake'), real ? 'OFFICIAL' : 'FAKE');
-  mark.append(el('small', '', real ? '実在' : '架空'));
+function stamp(kind: 'real' | 'fake' | 'correct') {
+  const labels = { real: ['OFFICIAL', '実在'], fake: ['FAKE', '架空'], correct: ['CORRECT', '正答'] };
+  const [english, japanese] = labels[kind];
+  const mark = el('span', kind === 'fake' ? 'stamp fake' : 'stamp', english);
+  mark.append(el('small', '', japanese));
   return mark;
 }

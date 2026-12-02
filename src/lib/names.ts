@@ -47,6 +47,14 @@ export function mapUrl(lat: number, lon: number): string {
   return `https://www.openstreetmap.org/?mlat=${lat}&mlon=${lon}#map=13/${lat}/${lon}`;
 }
 
+export function embedMapUrl([west, south, east, north]: readonly number[]): string {
+  const dx = (east - west) * 0.3;
+  const dy = (north - south) * 0.3;
+  const bbox = [west - dx, south - dy, east + dx, north + dy];
+  const params = new URLSearchParams({ bbox: bbox.join(','), layer: 'mapnik' });
+  return 'https://www.openstreetmap.org/export/embed.html?' + params;
+}
+
 export const provinceCodes: Record<string, string> = {
   10: 'NL', 11: 'PE', 12: 'NS', 13: 'NB', 24: 'QC', 35: 'ON', 46: 'MB',
   47: 'SK', 48: 'AB', 59: 'BC', 60: 'YT', 61: 'NT', 62: 'NU',

@@ -9,7 +9,7 @@
   --green: #1e7b4f;
   --red: #c8102e;
   --rule: #c5c2ae;
-  --serif: "Libre Baskerville", Georgia, serif;
+  --serif: "Libre Baskerville", Georgia, "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif JP", "M PLUS Rounded 1c", serif;
   --terrain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 180'%3E%3Cg fill='none' stroke='%237a8a71' stroke-opacity='.16' stroke-width='.9'%3E%3Cpath id='a' d='M-40 148Q-5 96 46 111T113 73T173 31T259-22M-35 157Q0 105 48 120T122 79T177 40T268-16M-32 166Q4 114 51 129T132 85T183 49T278-10M-27 177Q8 124 53 138T142 90T189 58T289-4M-20 188Q14 134 56 147T152 95T195 67T299 3M-16 198Q17 144 59 156T162 100T201 76T311 10'/%3E%3Cuse href='%23a' x='-115' y='-65'/%3E%3C/g%3E%3C/svg%3E");
   font-family: "M PLUS Rounded 1c", system-ui, sans-serif;
   color: var(--ink);
@@ -66,7 +66,7 @@ footer p { margin: .25em 0; }
 .lake-card.dragging { transition: none; }
 .overlay { position: absolute; inset: 12px auto auto 12px; color: var(--green); font-weight: bold; }
 .fake { color: var(--red); }
-.playing main { padding-bottom: calc(110px + env(safe-area-inset-bottom)); }
+.playing main:has(.dock) { padding-bottom: calc(110px + env(safe-area-inset-bottom)); }
 .game-head { margin-bottom: 18px; color: var(--pine); }
 .dots { display: flex; gap: 6px; margin: 9px 0 23px; }
 .dots i { width: 11px; height: 11px; border: 1px solid #858d7f; border-radius: 50%; }
@@ -80,11 +80,13 @@ footer p { margin: .25em 0; }
 .choices { display: grid; gap: 10px; }
 .choice { text-align: left; padding: 12px; min-height: 56px; display: grid; grid-template-columns: 24px 1fr; column-gap: 8px; align-items: center; }
 .choice .meta { grid-column: 2; }
-.correct-choice { border: 2px solid var(--pine); background: #e2eddf; }
+.lake-card:has(.stamp) { padding-top: 88px; }
+.wrong-choice { border: 2px solid var(--red); background: #fbe7e7; }
+.correct-choice { position: relative; padding-right: 96px; min-height: 92px; border: 2px solid var(--pine); background: #e2eddf; }
 .num { color: var(--pine); font-family: Georgia,serif; }
 .reveal:not(:empty) { margin-top: 15px; scroll-margin-bottom: calc(95px + env(safe-area-inset-bottom)); }
 .reveal h2 { margin: 0 0 12px; }
-.stamp { display: inline-grid; place-content: center; width: 90px; aspect-ratio: 1; text-align: center; border: 4px double currentColor; border-radius: 50%; color: var(--green); font: bold 1rem Georgia,serif; transform: rotate(-9deg); animation: stamp .24s ease-out; margin: 4px 0 16px; }
+.stamp { display: inline-grid; place-content: center; position: absolute; top: 6px; right: 6px; width: 80px; white-space: nowrap; pointer-events: none; aspect-ratio: 1; text-align: center; border: 4px double currentColor; border-radius: 50%; color: var(--green); font: bold .78rem/1.25 var(--serif); transform: rotate(-9deg); animation: stamp .24s ease-out; background: var(--card); }
 .stamp.fake { color: var(--red); }
 .stamp small { color: inherit; }
 @keyframes stamp { from { opacity: 0; transform: rotate(-18deg) scale(1.45); } }
@@ -116,17 +118,3 @@ input,textarea { display: block; width: 100%; background: white; border: 1px sol
 dialog.panel { color: var(--ink); margin: auto; width: min(90vw,420px); max-height: 85dvh; }
 dialog::backdrop { background: #0a2a3fa8; }
 @media (prefers-reduced-motion: reduce) { *,*::before,*::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
-.choice-dock {
-  position: fixed;
-  bottom: 0;
-  left: 50%;
-  transform: translateX(-50%);
-  width: min(100%, 480px);
-  max-height: 60dvh;
-  padding: 12px 16px calc(12px + env(safe-area-inset-bottom));
-  overflow-y: auto;
-  background: var(--paper);
-  border-top: 1px solid var(--rule);
-  z-index: 2;
-}
-.playing main:has(.choice-dock) { padding-bottom: calc(60dvh + 12px); }

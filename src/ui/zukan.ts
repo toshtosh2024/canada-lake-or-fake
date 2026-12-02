@@ -1,13 +1,14 @@
 import { categories } from '../lib/labels';
-import { mapUrl } from '../lib/names';
-import { app, button, data, el, footer, lakeName, link, official, province, store } from './common';
+import { app, button, data, details, el, footer, lakeName, store } from './common';
 
 export function zukan() {
   const seen = store.discovered('real');
   const fakes = store.discovered('fake');
   const tabs = el('div', 'tabs');
   const cards = el('div', 'cards');
-  const seenCount = data.real.filter(l => seen.has(l.name)).length;
+  const discovered = data.real.filter(l => seen.has(l.name));
+  const ordered = [...discovered, ...data.real.filter(l => !seen.has(l.name))];
+  const seenCount = discovered.length;
   const progress = el('progress');
   progress.max = data.real.length;
   progress.value = seenCount;
@@ -16,15 +17,11 @@ export function zukan() {
   function filter(category: string) {
     Array.from(tabs.children).forEach((b, i) => b.setAttribute('aria-pressed', String(filters[i][0] === category)));
     cards.replaceChildren();
-    for (const l of data.real.filter(l => !category || category === l.category)) {
+    for (const l of ordered.filter(l => !category || category === l.category)) {
       const known = seen.has(l.name);
       const card = el('article', known ? 'panel' : 'panel unknown');
-      card.append(el('small', '', categories[l.category]), lakeName(known ? l.name : '？？？ Lake'));
-      if (known) {
-        const actions = el('div', 'links');
-        actions.append(link('🗺 地図', mapUrl(l.lat, l.lon)), official(l.id));
-        card.append(el('p', '', l.ja), el('p', '', province(l.province)), el('p', '', '名称決定日　' + l.decision), actions);
-      }
+      card.append(el('small', '', categories[l.category]), lakeName(known ? l.name : '??? Lake'));
+      if (known) card.append(el('p', '', l.ja), details(l));
       cards.append(card);
     }
   }

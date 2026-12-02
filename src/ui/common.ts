@@ -1,7 +1,7 @@
 import generated from '../data/lakes.json';
 import { createStorage } from '../lib/storage';
 import { provinceLabel } from '../lib/labels';
-import { geonames, mapUrl } from '../lib/names';
+import { embedMapUrl, geonames, mapUrl } from '../lib/names';
 import type { LakeData, FakeLake, RealLake, Question } from '../types';
 
 export const data = generated as LakeData;
@@ -59,8 +59,7 @@ export function details(l: RealLake) {
     else {
       const frame = el('iframe');
       frame.title = l.name + ' の地図';
-      const params = new URLSearchParams({ bbox: l.bbox.join(','), layer: 'mapnik', marker: [l.lat, l.lon].join(',') });
-      frame.src = 'https://www.openstreetmap.org/export/embed.html?' + params;
+      frame.src = embedMapUrl(l.bbox);
       map.append(frame, link('OpenStreetMap で開く', mapUrl(l.lat, l.lon)));
     }
     toggle.setAttribute('aria-expanded', String(Boolean(map.childElementCount)));

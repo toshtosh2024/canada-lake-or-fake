@@ -24,10 +24,12 @@ function format(item: Item) {
 
 type Match = ReturnType<typeof format>;
 export type CheckerResult =
-  | { ok: true; name: string; inQuiz: boolean; count: number; matches: Match[]; similar: Match[] }
+  | { ok: true; name: string; quizKind: 'real' | 'fake' | undefined; count: number; matches: Match[]; similar: Match[] }
   | { ok: false; message: string };
 
-export async function checkLake(input: string, quizNames: Iterable<string> = [],
+type QuizNames = Record<'real' | 'fake', readonly { name: string }[]>;
+
+export async function checkLake(input: string, quiz: QuizNames = { real: [], fake: [] },
   fetcher: typeof fetch = fetch): Promise<CheckerResult> {
   const name = checkerName(input);
   if (!searchTerm(input)) return { ok: false, message: '湖名を入力してください' };
@@ -45,7 +47,8 @@ export async function checkLake(input: string, quizNames: Iterable<string> = [],
     const matches = lakes.filter(i => exactName(i.name) === key);
     const part = distinctive(name);
     const similar = matches.length || !part ? [] : (await search(part, 200)).filter(i => containsWords(distinctive(i.name), part));
-    return { ok: true, name, inQuiz: Array.from(quizNames).some(n => exactName(n) === key),
+    const quizKind = (['real', 'fake'] as const).find(kind => quiz[kind].some(l => exactName(l.name) === key));
+    return { ok: true, name, quizKind,
       count: matches.length, matches: matches.slice(0, 10).map(format), similar: similar.slice(0, 5).map(format) };
   } catch {
     return { ok: false, message: 'データベースに接続できませんでした。時間をおいてお試しください' };
