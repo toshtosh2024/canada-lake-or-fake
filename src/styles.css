@@ -1,4 +1,5 @@
 :root {
+  overflow-x: hidden;
   color-scheme: light;
   --paper: #f6f1e4;
   --card: #fffcf2;
@@ -27,7 +28,7 @@ header { display: flex; justify-content: space-between; align-items: center; bac
 header a { display: flex; gap: 9px; align-items: center; text-decoration: none; color: inherit; font: bold 1.05rem Georgia,serif; }
 header span { font: .76rem Georgia,serif; letter-spacing: .18em; }
 header b { color: #e2bd80; }
-main { padding: 19px clamp(14px,4vw,24px) max(26px,env(safe-area-inset-bottom)); overflow-wrap: anywhere; }
+main { padding: 19px clamp(14px,4vw,24px) max(26px,env(safe-area-inset-bottom)); overflow-x: clip; overflow-wrap: anywhere; }
 h1,h2,h3,p { margin: 0 0 .8em; }
 h1 { font-size: 1.65rem; color: var(--navy); }
 h2 { font-size: 1.22rem; margin-top: 1.2em; }
@@ -86,10 +87,10 @@ footer p { margin: .25em 0; }
 .num { color: var(--pine); font-family: Georgia,serif; }
 .reveal:not(:empty) { margin-top: 15px; scroll-margin-bottom: calc(95px + env(safe-area-inset-bottom)); }
 .reveal h2 { margin: 0 0 12px; }
-.stamp { display: inline-grid; place-content: center; position: absolute; top: 6px; right: 6px; width: 80px; white-space: nowrap; pointer-events: none; aspect-ratio: 1; text-align: center; border: 4px double currentColor; border-radius: 50%; color: var(--green); font: bold .78rem/1.25 var(--serif); transform: rotate(-9deg); animation: stamp .24s ease-out; background: var(--card); }
+.stamp { display: inline-grid; place-content: center; position: absolute; top: 6px; right: 12px; width: 80px; white-space: nowrap; pointer-events: none; aspect-ratio: 1; text-align: center; border: 4px double currentColor; border-radius: 50%; color: var(--green); font: bold .78rem/1.25 var(--serif); transform: rotate(-9deg); animation: stamp .24s ease-out; background: var(--card); }
 .stamp.fake { color: var(--red); }
 .stamp small { color: inherit; }
-@keyframes stamp { from { opacity: 0; transform: rotate(-18deg) scale(1.45); } }
+@keyframes stamp { from { opacity: 0; transform: rotate(-15deg) scale(1.2); } }
 .details p { margin-bottom: 5px; }
 .links { justify-content: start; gap: 16px; margin: 12px 0 4px; }
 .text-btn,.chip { padding: 7px 12px; }
