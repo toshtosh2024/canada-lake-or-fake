@@ -57,6 +57,11 @@ export function createStorage(backend = browserStorage()) {
 
   return {
     discovered, dailyResult, stats,
+    takeSwipeHint() {
+      if (read('swipeHint') || stats().plays || discovered('real').size || discovered('fake').size) return false;
+      write('swipeHint', true);
+      return true;
+    },
     discover(kind: 'real' | 'fake', names: Iterable<string>) {
       const all = discovered(kind);
       for (const name of names) all.add(name);

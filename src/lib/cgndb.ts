@@ -1,4 +1,4 @@
-import { checkerName, distinctive, exactName, geonames, province, searchUrl } from './names';
+import { containsWords, searchTerm, mapUrl, checkerName, distinctive, exactName, geonames, province, searchUrl } from './names';
 export { checkerName, distinctive, exactName };
 
 interface Item {
@@ -18,7 +18,7 @@ function format(item: Item) {
     id: item.id, name: item.name, province: province(item.province.code),
     lat: item.latitude, lon: item.longitude, bbox: item.bbox, decision: item.decision,
     officialUrl: geonames + '/' + encodeURIComponent(item.id) + '.html',
-    mapUrl: 'https://www.openstreetmap.org/?mlat=' + item.latitude + '&mlon=' + item.longitude,
+    mapUrl: mapUrl(item.latitude, item.longitude),
   };
 }
 
@@ -30,18 +30,21 @@ export type CheckerResult =
 export async function checkLake(input: string, quizNames: Iterable<string> = [],
   fetcher: typeof fetch = fetch): Promise<CheckerResult> {
   const name = checkerName(input);
-  if (!name) return { ok: false, message: '湖名を入力してください' };
+  if (!searchTerm(input)) return { ok: false, message: '湖名を入力してください' };
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), 10_000);
   try {
-    const response = await fetcher(searchUrl(name, 500), { signal: controller.signal });
-    if (!response.ok) throw new Error(String(response.status));
-    const { items }: { items: Item[] } = await response.json();
-    const lakes = items.filter(i => i.status.code === 'official' && i.concise.code === 'LAKE');
+    async function search(query: string, limit: number) {
+      const response = await fetcher(searchUrl(query, limit), { signal: controller.signal });
+      if (!response.ok) throw new Error(String(response.status));
+      const { items }: { items: Item[] } = await response.json();
+      return items.filter(i => i.status.code === 'official' && i.concise.code === 'LAKE');
+    }
+    const lakes = await search(searchTerm(name), 500);
     const key = exactName(name);
     const matches = lakes.filter(i => exactName(i.name) === key);
     const part = distinctive(name);
-    const similar = matches.length || !part ? [] : lakes.filter(i => distinctive(i.name).includes(part));
+    const similar = matches.length || !part ? [] : (await search(part, 200)).filter(i => containsWords(distinctive(i.name), part));
     return { ok: true, name, inQuiz: Array.from(quizNames).some(n => exactName(n) === key),
       count: matches.length, matches: matches.slice(0, 10).map(format), similar: similar.slice(0, 5).map(format) };
   } catch {

@@ -49,3 +49,19 @@ test('timeout aborts the pending fetch after ten seconds', async () => {
     expect(await pending).toMatchObject({ ok: false, message: expect.stringContaining('接続できません') });
   } finally { vi.useRealTimers(); }
 });
+
+test('removes symbols only from the query and preserves the official spelling for matching', async () => {
+  const fetcher = vi.fn<typeof fetch>().mockResolvedValue(Response.json({ items: [{ ...item, name: 'Été-2! Lake' }] }));
+  const result = await checkLake('Été-2!', [], fetcher);
+  expect(new URL(String(fetcher.mock.calls[0][0])).searchParams.get('q')).toBe('Été-2 Lake');
+  expect(fetcher).toHaveBeenCalledTimes(1);
+  expect(result).toMatchObject({ count: 1, matches: [{ mapUrl: expect.stringMatching(/#map=13\/55\/-96$/) }] });
+});
+
+test('searches again by distinctive words and excludes partial word matches', async () => {
+  const fetcher = vi.fn<typeof fetch>().mockResolvedValueOnce(Response.json({ items: [] }))
+    .mockResolvedValueOnce(Response.json({ items: ['Chin Pond', 'Upper Hi Pond'].map(name => ({ ...item, name })) }));
+  const result = await checkLake('Hi', [], fetcher);
+  expect(fetcher.mock.calls.map(([url]) => new URL(String(url)).search)).toEqual(['?q=Hi%20Lake&num=500', '?q=hi&num=200']);
+  expect(result).toMatchObject({ count: 0, similar: [{ name: 'Upper Hi Pond' }] });
+});

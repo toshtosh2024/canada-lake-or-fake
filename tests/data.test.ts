@@ -1,3 +1,4 @@
+import { distinctive, selectNearMisses } from '../src/lib/names';
 import { expect, test } from 'vitest';
 import data from '../src/data/lakes.json';
 import real from '../data/source/real.json';
@@ -37,4 +38,22 @@ test('generated records preserve curated fields and contain CGNDB evidence', () 
     for (const near of lake.nearMisses)
       expect([near.id, near.name, near.concise, near.province].every(Boolean)).toBe(true);
   });
+});
+
+test('generated near misses contain the whole distinctive phrase', () => {
+  for (const lake of data.fake) {
+    const phrase = distinctive(lake.name).split(' ');
+    for (const near of lake.nearMisses) {
+      const tokens = distinctive(near.name).split(' ');
+      expect(tokens.some((_, i) => phrase.every((word, j) => tokens[i + j] === word)), near.name).toBe(true);
+    }
+  }
+});
+
+test('near misses skip unofficial and partial matches before applying the limit', () => {
+  const features = ['Chin Hill', 'Hi Channel', 'Hi Hill', 'Upper Hi River', 'Hi Cove', 'Hi Peak']
+    .map((name, i) => ({ id: String(i), name, status: { code: i === 1 ? 'former' : 'official' },
+      concise: { code: 'MTN' }, province: { code: 35 } }));
+  expect(selectNearMisses(features, distinctive('Hi Lake')).map(item => item.name))
+    .toEqual(['Hi Hill', 'Upper Hi River', 'Hi Cove']);
 });

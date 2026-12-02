@@ -1,7 +1,7 @@
 import { mkdir, readFile, rename, writeFile } from 'node:fs/promises';
 import { setTimeout as sleep } from 'node:timers/promises';
 import { jstDate } from '../src/lib/daily.ts';
-import { distinctive, exactName, geonames, province, searchUrl } from '../src/lib/names.ts';
+import { containsWords, searchTerm, distinctive, exactName, geonames, province, searchUrl, selectNearMisses } from '../src/lib/names.ts';
 
 const root = new URL('../', import.meta.url);
 const [real, fake, specials] = await Promise.all(['real', 'fake', 'specials'].map(async key =>
@@ -47,7 +47,7 @@ async function get(url) {
 }
 
 async function search(name) {
-  const { items } = await get(searchUrl(name, 1000));
+  const { items } = await get(searchUrl(searchTerm(name), 1000));
   if (!Array.isArray(items)) throw new Error('Missing search results for ' + name);
   return items;
 }
@@ -66,18 +66,16 @@ async function verifyReal({ cgndbId, ...row }) {
 
 async function verifyFake(row) {
   const query = distinctive(row.name);
-  const nearMisses = [];
-  for (const item of await search(query)) {
+  const items = await search(query);
+  for (const item of items) {
     const part = distinctive(item.name);
-    const contains = (' ' + part + ' ').includes(' ' + query + ' ');
+    const contains = containsWords(part, query);
     if (exactName(item.name) === exactName(row.name) || (item.concise.code === 'LAKE' && part === query))
       errors.push(row.name + ': matched ' + item.name + ' (' + item.id + ')');
     else if (item.concise.code === 'LAKE' && contains)
       warnings.push(row.name + ': ' + item.name + ' (' + item.id + ')');
-    if (part.includes(query) && item.status.code === 'official' && nearMisses.length < 3)
-      nearMisses.push({ id: item.id, name: item.name, concise: item.concise.code, province: province(item.province.code) });
   }
-  return { ...row, nearMisses };
+  return { ...row, nearMisses: selectNearMisses(items, query) };
 }
 
 const data = { verifiedAt: jstDate(), real: [], fake: [], specials };
