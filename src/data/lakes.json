@@ -1,0 +1,3796 @@
+{
+  "verifiedAt": "2026-12-03",
+  "real": [
+    {
+      "id": "FCVUT",
+      "name": "This Lake",
+      "ja": "この湖",
+      "category": "pointer",
+      "note": "同じオンタリオ州の That Lake とは約450km離れている。",
+      "province": "ON",
+      "lat": 50.184444,
+      "lon": -86.164664,
+      "bbox": [
+        -86.1790765,
+        50.1693562,
+        -86.1513714,
+        50.1981434
+      ],
+      "decision": "1956-12-06",
+      "location": "Cochrane",
+      "sameNameCount": 1
+    },
+    {
+      "id": "FCVPD",
+      "name": "That Lake",
+      "ja": "あの湖",
+      "category": "pointer",
+      "note": "同じオンタリオ州の This Lake とは約450km離れている。",
+      "province": "ON",
+      "lat": 48.363423,
+      "lon": -91.780858,
+      "bbox": [
+        -91.7938854,
+        48.3490619,
+        -91.7673565,
+        48.3781334
+      ],
+      "decision": "1962-12-31",
+      "location": "Rainy River",
+      "sameNameCount": 1
+    },
+    {
+      "id": "JDDHH",
+      "name": "Another Lake",
+      "ja": "もう一つの湖",
+      "category": "pointer",
+      "note": "約450m隣に And Another Lake があり、同じ1991年12月13日に名前が決まった。",
+      "province": "BC",
+      "lat": 49.889722,
+      "lon": -120.237778,
+      "bbox": [
+        -120.2485733,
+        49.8802281,
+        -120.2278998,
+        49.898878
+      ],
+      "decision": "1991-12-13",
+      "location": "Kamloops Division Yale Land District",
+      "sameNameCount": 2
+    },
+    {
+      "id": "JDDHI",
+      "name": "And Another Lake",
+      "ja": "そしてもう一つの湖",
+      "category": "pointer",
+      "note": "Another Lake の約450m隣にあり、同じ1991年12月13日に名前が決まった。",
+      "province": "BC",
+      "lat": 49.891944,
+      "lon": -120.2325,
+      "bbox": [
+        -120.2393326,
+        49.8855718,
+        -120.2258032,
+        49.8984549
+      ],
+      "decision": "1991-12-13",
+      "location": "Kamloops Division Yale Land District",
+      "sameNameCount": 1
+    },
+    {
+      "id": "GCCDH",
+      "name": "Other Lake",
+      "ja": "ほかの湖",
+      "category": "pointer",
+      "province": "MB",
+      "lat": 57.2967903,
+      "lon": -100.6660042,
+      "bbox": [
+        -100.6861253,
+        57.274526,
+        -100.6453423,
+        57.3171312
+      ],
+      "decision": "2020-09-30",
+      "location": null,
+      "sameNameCount": 1
+    },
+    {
+      "id": "FDCVF",
+      "name": "Where Lake",
+      "ja": "どこ湖",
+      "category": "pointer",
+      "province": "ON",
+      "lat": 48.217648,
+      "lon": -84.019002,
+      "bbox": [
+        -84.0382691,
+        48.201881,
+        -83.998678,
+        48.2317895
+      ],
+      "decision": "1969-10-20",
+      "location": "Algoma",
+      "sameNameCount": 1
+    },
+    {
+      "id": "FDLKR",
+      "name": "My Lake",
+      "ja": "わたしの湖",
+      "category": "pointer",
+      "province": "ON",
+      "lat": 48.9661111,
+      "lon": -86.1247222,
+      "bbox": [
+        -86.1366552,
+        48.951587,
+        -86.1135314,
+        48.9816383
+      ],
+      "decision": "1968-09-24",
+      "location": "Thunder Bay",
+      "sameNameCount": 2
+    },
+    {
+      "id": "FDFYK",
+      "name": "Your Lake",
+      "ja": "あなたの湖",
+      "category": "pointer",
+      "province": "ON",
+      "lat": 48.471175,
+      "lon": -91.887968,
+      "bbox": [
+        -91.9225879,
+        48.4624618,
+        -91.8530333,
+        48.4846612
+      ],
+      "decision": "1930-12-30",
+      "location": "Rainy River",
+      "sameNameCount": 1
+    },
+    {
+      "id": "JBGAB",
+      "name": "Okay Lake",
+      "ja": "オッケー湖",
+      "category": "pointer",
+      "province": "BC",
+      "lat": 49.179722,
+      "lon": -124.201667,
+      "bbox": [
+        -124.2099779,
+        49.1722318,
+        -124.1932208,
+        49.1872541
+      ],
+      "decision": "1979-07-12",
+      "location": "Dunsmuir Land District",
+      "sameNameCount": 1
+    },
+    {
+      "id": "KAACZ",
+      "name": "Almost Lake",
+      "ja": "ほぼ湖",
+      "category": "pointer",
+      "province": "YT",
+      "lat": 60.4212054,
+      "lon": -131.0679822,
+      "bbox": [
+        -131.0971153,
+        60.4017124,
+        -131.04031,
+        60.4414607
+      ],
+      "decision": "1947-06-03",
+      "location": null,
+      "sameNameCount": 1
+    },
+    {
+      "id": "GAKQP",
+      "name": "Hello Lake",
+      "ja": "ハロー湖",
+      "category": "pointer",
+      "province": "MB",
+      "lat": 49.933889,
+      "lon": -95.150555,
+      "bbox": [
+        -95.1758835,
+        49.9247462,
+        -95.1398108,
+        49.944278
+      ],
+      "decision": "1962-07-17",
+      "location": "11-17-E",
+      "sameNameCount": 2
+    },
+    {
+      "id": "FANMU",
+      "name": "Bye Lake",
+      "ja": "バイバイ湖",
+      "category": "pointer",
+      "province": "ON",
+      "lat": 51.523228,
+      "lon": -89.530709,
+      "bbox": [
+        -89.5447173,
+        51.5116755,
+        -89.5163593,
+        51.5351393
+      ],
+      "decision": "1960-08-04",
+      "location": "Kenora",
+      "sameNameCount": 1
+    },
+    {
+      "id": "HABGD",
+      "name": "Farewell Lake",
+      "ja": "さらば湖",
+      "category": "pointer",
+      "province": "SK",
+      "lat": 52.469646,
+      "lon": -109.37603,
+      "bbox": [
+        -109.3940442,
+        52.4492633,
+        -109.3562163,
+        52.4869469
+      ],
+      "decision": "1939-12-12",
+      "location": "27-40-24-W3",
+      "sameNameCount": 5
+    },
+    {
+      "id": "FDBXO",
+      "name": "Welcome Lake",
+      "ja": "ようこそ湖",
+      "category": "pointer",
+      "province": "ON",
+      "lat": 49.2677778,
+      "lon": -80.3872222,
+      "bbox": [
+        -80.398603,
+        49.2577877,
+        -80.3779147,
+        49.2771158
+      ],
+      "decision": "1950-01-16",
+      "location": "Cochrane",
+      "sameNameCount": 6
+    },
+    {
+      "id": "JCJVX",
+      "name": "Haha Lake",
+      "ja": "ハハ湖（笑）",
+      "category": "pointer",
+      "province": "BC",
+      "lat": 49.428889,
+      "lon": -115.490278,
+      "bbox": [
+        -115.4986956,
+        49.4202123,
+        -115.4814306,
+        49.4377217
+      ],
+      "decision": "1950-12-07",
+      "location": "Kootenay Land District",
+      "sameNameCount": 1
+    },
+    {
+      "id": "HAFTW",
+      "name": "Hurry Lake",
+      "ja": "いそげ湖",
+      "category": "pointer",
+      "province": "SK",
+      "lat": 59.657812,
+      "lon": -107.884999,
+      "bbox": [
+        -107.9025299,
+        59.636336,
+        -107.8601255,
+        59.6728906
+      ],
+      "decision": "1937-11-02",
+      "location": null,
+      "sameNameCount": 1
+    },
+    {
+      "id": "GBAWC",
+      "name": "Stupid Lake",
+      "ja": "バカ湖",
+      "category": "insult",
+      "province": "MB",
+      "lat": 55.663611,
+      "lon": -93.447778,
+      "bbox": [
+        -93.4685025,
+        55.6476294,
+        -93.4290614,
+        55.6797905
+      ],
+      "decision": "1978-02-09",
+      "location": "77-4-E2",
+      "sameNameCount": 1
+    },
+    {
+      "id": "JCKMW",
+      "name": "Useless Lake",
+      "ja": "役立たず湖",
+      "category": "insult",
+      "province": "BC",
+      "lat": 54.055833,
+      "lon": -130.044444,
+      "bbox": [
+        -130.0531259,
+        54.0485023,
+        -130.0360046,
+        54.0635754
+      ],
+      "decision": "1954-07-08",
+      "location": "Range 5 Coast Land District",
+      "sameNameCount": 2
+    },
+    {
+      "id": "FBAIQ",
+      "name": "Dummy Lake",
+      "ja": "おバカ湖",
+      "category": "insult",
+      "province": "ON",
+      "lat": 50.117866,
+      "lon": -94.522526,
+      "bbox": [
+        -94.5389074,
+        50.105396,
+        -94.5026264,
+        50.1294757
+      ],
+      "decision": "1939-12-12",
+      "location": "Kenora",
+      "sameNameCount": 1
+    },
+    {
+      "id": "FENXL",
+      "name": "Fool Lake",
+      "ja": "まぬけ湖",
+      "category": "insult",
+      "province": "ON",
+      "lat": 48.000883,
+      "lon": -82.019138,
+      "bbox": [
+        -82.0315777,
+        47.9902111,
+        -82.0084587,
+        48.010413
+      ],
+      "decision": "1953-10-01",
+      "location": "Sudbury",
+      "sameNameCount": 1
+    },
+    {
+      "id": "JAISS",
+      "name": "Crazy Lake",
+      "ja": "クレイジー湖",
+      "category": "insult",
+      "province": "BC",
+      "lat": 52.364444,
+      "lon": -121.744444,
+      "bbox": [
+        -121.7590315,
+        52.354458,
+        -121.7305869,
+        52.3751406
+      ],
+      "decision": "1939-12-12",
+      "location": "Cariboo Land District",
+      "sameNameCount": 6
+    },
+    {
+      "id": "GBEPO",
+      "name": "Wrong Lake",
+      "ja": "まちがい湖",
+      "category": "insult",
+      "province": "MB",
+      "lat": 52.643333,
+      "lon": -96.224444,
+      "bbox": [
+        -96.3140848,
+        52.6009266,
+        -96.1411889,
+        52.6731467
+      ],
+      "decision": "1937-02-18",
+      "location": null,
+      "sameNameCount": 3
+    },
+    {
+      "id": "GARNV",
+      "name": "Mistake Lake",
+      "ja": "ミス湖",
+      "category": "insult",
+      "province": "MB",
+      "lat": 57.128889,
+      "lon": -94.946389,
+      "bbox": [
+        -94.9876163,
+        57.1084579,
+        -94.8948315,
+        57.1501888
+      ],
+      "decision": "1949-04-07",
+      "location": null,
+      "sameNameCount": 4
+    },
+    {
+      "id": "FAKHY",
+      "name": "Blunder Lake",
+      "ja": "大失敗湖",
+      "category": "insult",
+      "province": "ON",
+      "lat": 48.424443,
+      "lon": -90.269433,
+      "bbox": [
+        -90.2866826,
+        48.4077694,
+        -90.2522252,
+        48.4421201
+      ],
+      "decision": "1936-10-06",
+      "location": "Thunder Bay",
+      "sameNameCount": 1
+    },
+    {
+      "id": "IADAG",
+      "name": "Error Lake",
+      "ja": "エラー湖",
+      "category": "insult",
+      "province": "AB",
+      "lat": 52.9086111,
+      "lon": -116.5138889,
+      "bbox": [
+        -116.5223751,
+        52.899005,
+        -116.5051207,
+        52.9186634
+      ],
+      "decision": "1939-12-12",
+      "location": "45-18-W5",
+      "sameNameCount": 2
+    },
+    {
+      "id": "FEGEF",
+      "name": "Bad Lake",
+      "ja": "ダメ湖",
+      "category": "insult",
+      "province": "ON",
+      "lat": 45.78512,
+      "lon": -78.85763,
+      "bbox": [
+        -78.8655855,
+        45.7772593,
+        -78.8496218,
+        45.7935107
+      ],
+      "decision": "1933-12-05",
+      "location": "Nipissing",
+      "sameNameCount": 5
+    },
+    {
+      "id": "HAJJH",
+      "name": "Rude Lake",
+      "ja": "失礼な湖",
+      "category": "insult",
+      "province": "SK",
+      "lat": 54.788595,
+      "lon": -107.91291,
+      "bbox": [
+        -107.9292912,
+        54.7742825,
+        -107.8958791,
+        54.8059892
+      ],
+      "decision": "1957-09-05",
+      "location": "9-67-13-W3",
+      "sameNameCount": 2
+    },
+    {
+      "id": "FAVFU",
+      "name": "Damn Lake",
+      "ja": "ちくしょう湖",
+      "category": "insult",
+      "province": "ON",
+      "lat": 46.5391667,
+      "lon": -83.4091667,
+      "bbox": [
+        -83.4236802,
+        46.526923,
+        -83.3957162,
+        46.5523106
+      ],
+      "decision": "1952-07-03",
+      "location": "Algoma",
+      "sameNameCount": 1
+    },
+    {
+      "id": "FBMWB",
+      "name": "Heck Lake",
+      "ja": "ちぇっ湖",
+      "category": "insult",
+      "province": "ON",
+      "lat": 45.461438,
+      "lon": -79.033796,
+      "bbox": [
+        -79.0460494,
+        45.4513659,
+        -79.0212637,
+        45.4714649
+      ],
+      "decision": "1951-01-17",
+      "location": "Muskoka",
+      "sameNameCount": 1
+    },
+    {
+      "id": "FBADZ",
+      "name": "Dud Lake",
+      "ja": "ハズレ湖",
+      "category": "insult",
+      "province": "ON",
+      "lat": 48.1219445,
+      "lon": -85.3408333,
+      "bbox": [
+        -85.3565481,
+        48.1033978,
+        -85.3268726,
+        48.1382241
+      ],
+      "decision": "1955-10-06",
+      "location": "Thunder Bay",
+      "sameNameCount": 3
+    },
+    {
+      "id": "FAXUH",
+      "name": "Odd Lake",
+      "ja": "変な湖",
+      "category": "insult",
+      "province": "ON",
+      "lat": 50.679167,
+      "lon": -95.154167,
+      "bbox": [
+        -95.160925,
+        50.6683862,
+        -95.0896564,
+        50.690853
+      ],
+      "decision": "1949-08-25",
+      "location": "Kenora",
+      "sameNameCount": 3
+    },
+    {
+      "id": "LAGKQ",
+      "name": "Disappointment Lake",
+      "ja": "がっかり湖",
+      "category": "mood",
+      "province": "NT",
+      "lat": 60.08351065028,
+      "lon": -110.451016,
+      "bbox": [
+        -110.5378532,
+        60.0064632,
+        -110.3897259,
+        60.165759
+      ],
+      "decision": "1940-04-23",
+      "location": "Mackenzie",
+      "sameNameCount": 5
+    },
+    {
+      "id": "JBRGV",
+      "name": "Misery Lake",
+      "ja": "みじめ湖",
+      "category": "mood",
+      "province": "BC",
+      "lat": 49.771944,
+      "lon": -123.605,
+      "bbox": [
+        -123.6203847,
+        49.7577184,
+        -123.59108,
+        49.7861478
+      ],
+      "decision": "1955-06-02",
+      "location": "New Westminster Land District",
+      "sameNameCount": 3
+    },
+    {
+      "id": "HAMOE",
+      "name": "Unlucky Lake",
+      "ja": "ツイてない湖",
+      "category": "mood",
+      "province": "SK",
+      "lat": 54.286397,
+      "lon": -108.080055,
+      "bbox": [
+        -108.1084571,
+        54.2740933,
+        -108.0572701,
+        54.2985703
+      ],
+      "decision": "1945-07-28",
+      "location": "61-14-W3",
+      "sameNameCount": 1
+    },
+    {
+      "id": "FALVI",
+      "name": "Broke Lake",
+      "ja": "金欠湖",
+      "category": "mood",
+      "province": "ON",
+      "lat": 50.603132,
+      "lon": -91.685536,
+      "bbox": [
+        -91.7004836,
+        50.5862481,
+        -91.6723104,
+        50.6172204
+      ],
+      "decision": "1960-05-05",
+      "location": "Kenora",
+      "sameNameCount": 1
+    },
+    {
+      "id": "FCIGD",
+      "name": "Poverty Lake",
+      "ja": "貧乏湖",
+      "category": "mood",
+      "province": "ON",
+      "lat": 50.268603,
+      "lon": -86.292204,
+      "bbox": [
+        -86.3305864,
+        50.2300419,
+        -86.2448715,
+        50.3038822
+      ],
+      "decision": "1933-02-14",
+      "location": "Cochrane",
+      "sameNameCount": 2
+    },
+    {
+      "id": "FBPNA",
+      "name": "Hungry Lake",
+      "ja": "はらぺこ湖",
+      "category": "mood",
+      "province": "ON",
+      "lat": 44.80667,
+      "lon": -76.894469,
+      "bbox": [
+        -76.9250061,
+        44.7864441,
+        -76.8585325,
+        44.8302478
+      ],
+      "decision": "1941-04-29",
+      "location": "Frontenac",
+      "sameNameCount": 6
+    },
+    {
+      "id": "JCDIM",
+      "name": "Thirsty Lake",
+      "ja": "のどカラカラ湖",
+      "category": "mood",
+      "province": "BC",
+      "lat": 51.878056,
+      "lon": -121.549722,
+      "bbox": [
+        -121.5619283,
+        51.8682837,
+        -121.5368653,
+        51.8888479
+      ],
+      "decision": "1936-04-28",
+      "location": "Lillooet Land District",
+      "sameNameCount": 1
+    },
+    {
+      "id": "FCAFM",
+      "name": "Lonely Lake",
+      "ja": "さびしい湖",
+      "category": "mood",
+      "province": "ON",
+      "lat": 48.520073,
+      "lon": -91.592102,
+      "bbox": [
+        -91.6358458,
+        48.500077,
+        -91.5623596,
+        48.5461914
+      ],
+      "decision": "1930-12-30",
+      "location": "Rainy River",
+      "sameNameCount": 12
+    },
+    {
+      "id": "FCPBN",
+      "name": "Sleepy Lake",
+      "ja": "ねむい湖",
+      "category": "mood",
+      "province": "ON",
+      "lat": 46.839094,
+      "lon": -82.524816,
+      "bbox": [
+        -82.5382162,
+        46.8275023,
+        -82.5109583,
+        46.8502487
+      ],
+      "decision": "1974-06-14",
+      "location": "Algoma",
+      "sameNameCount": 1
+    },
+    {
+      "id": "JAXMD",
+      "name": "Lazy Lake",
+      "ja": "なまけ者湖",
+      "category": "mood",
+      "province": "BC",
+      "lat": 49.824167,
+      "lon": -115.623333,
+      "bbox": [
+        -115.6347329,
+        49.8105094,
+        -115.6111095,
+        49.8382851
+      ],
+      "decision": "1959-12-10",
+      "location": "Kootenay Land District",
+      "sameNameCount": 4
+    },
+    {
+      "id": "GAFYB",
+      "name": "Crying Lake",
+      "ja": "泣いてる湖",
+      "category": "mood",
+      "province": "MB",
+      "lat": 56.448611,
+      "lon": -96.052222,
+      "bbox": [
+        -96.1191955,
+        56.4263723,
+        -95.9882129,
+        56.4782239
+      ],
+      "decision": "1944-06-27",
+      "location": null,
+      "sameNameCount": 1
+    },
+    {
+      "id": "FBWNH",
+      "name": "Laughing Lake",
+      "ja": "笑ってる湖",
+      "category": "mood",
+      "province": "ON",
+      "lat": 46.951247,
+      "lon": -83.682968,
+      "bbox": [
+        -83.7043348,
+        46.9364685,
+        -83.6653144,
+        46.9649356
+      ],
+      "decision": "1952-07-03",
+      "location": "Algoma",
+      "sameNameCount": 1
+    },
+    {
+      "id": "FCWHX",
+      "name": "Tickle Lake",
+      "ja": "くすぐり湖",
+      "category": "mood",
+      "province": "ON",
+      "lat": 49.1207644,
+      "lon": -85.8303638,
+      "bbox": [
+        -85.8362839,
+        49.1153899,
+        -85.8244521,
+        49.1261584
+      ],
+      "decision": "1958-07-03",
+      "location": "Thunder Bay",
+      "sameNameCount": 1
+    },
+    {
+      "id": "GBAOR",
+      "name": "Stinky Lake",
+      "ja": "くさい湖",
+      "category": "mood",
+      "province": "MB",
+      "lat": 52.47,
+      "lon": -101.34056,
+      "bbox": [
+        -101.3501634,
+        52.4610697,
+        -101.3314362,
+        52.4793856
+      ],
+      "decision": "1977-03-31",
+      "location": "30-40-27-W",
+      "sameNameCount": 2
+    },
+    {
+      "id": "FCMKA",
+      "name": "Rotten Lake",
+      "ja": "くさった湖",
+      "category": "mood",
+      "province": "ON",
+      "lat": 44.457212,
+      "lon": -78.014236,
+      "bbox": [
+        -78.0290017,
+        44.4404061,
+        -77.9996045,
+        44.4720211
+      ],
+      "decision": "1952-01-17",
+      "location": "Peterborough",
+      "sameNameCount": 2
+    },
+    {
+      "id": "GAGQB",
+      "name": "Dirty Lake",
+      "ja": "きたない湖",
+      "category": "mood",
+      "province": "MB",
+      "lat": 50.282778,
+      "lon": -100.03111,
+      "bbox": [
+        -100.0438827,
+        50.2739503,
+        -100.023217,
+        50.2940198
+      ],
+      "decision": "1956-01-19",
+      "location": "15-19-W",
+      "sameNameCount": 2
+    },
+    {
+      "id": "JDETJ",
+      "name": "Lumpy Lake",
+      "ja": "でこぼこ湖",
+      "category": "mood",
+      "province": "BC",
+      "lat": 53.598056,
+      "lon": -123.362778,
+      "bbox": [
+        -123.3798621,
+        53.5857349,
+        -123.3453251,
+        53.6104441
+      ],
+      "decision": "1994-03-07",
+      "location": "Cariboo Land District",
+      "sameNameCount": 1
+    },
+    {
+      "id": "HAQVQ",
+      "name": "Nameless Lake",
+      "ja": "名無し湖",
+      "category": "mystery",
+      "province": "SK",
+      "lat": 56.9834298,
+      "lon": -107.5506584,
+      "bbox": [
+        -107.6063576,
+        56.947973,
+        -107.5099952,
+        57.0359216
+      ],
+      "decision": "1938-02-01",
+      "location": null,
+      "sameNameCount": 3
+    },
+    {
+      "id": "FDSGC",
+      "name": "No Name Lake",
+      "ja": "名前なし湖",
+      "category": "mystery",
+      "province": "ON",
+      "lat": 49.3135,
+      "lon": -84.41457,
+      "bbox": [
+        -84.428907,
+        49.3036312,
+        -84.4031361,
+        49.3249515
+      ],
+      "decision": "1952-05-01",
+      "location": "Algoma",
+      "sameNameCount": 4
+    },
+    {
+      "id": "GADAB",
+      "name": "Blank Lake",
+      "ja": "空欄湖",
+      "category": "mystery",
+      "province": "MB",
+      "lat": 56.181667,
+      "lon": -97.333333,
+      "bbox": [
+        -97.372737,
+        56.1575615,
+        -97.2942361,
+        56.2042147
+      ],
+      "decision": "1944-06-27",
+      "location": "83-1-E",
+      "sameNameCount": 2
+    },
+    {
+      "id": "DAMFE",
+      "name": "Unknown Lake",
+      "ja": "不明湖",
+      "category": "mystery",
+      "province": "NB",
+      "lat": 45.299236,
+      "lon": -66.686157,
+      "bbox": [
+        -66.6950769,
+        45.2912201,
+        -66.6776091,
+        45.3069594
+      ],
+      "decision": "1953-09-10",
+      "location": "Charlotte",
+      "sameNameCount": 5
+    },
+    {
+      "id": "FBEVL",
+      "name": "Forgotten Lake",
+      "ja": "忘れられた湖",
+      "category": "mystery",
+      "province": "ON",
+      "lat": 50.064561,
+      "lon": -94.354995,
+      "bbox": [
+        -94.3779556,
+        50.0424207,
+        -94.3346173,
+        50.0895045
+      ],
+      "decision": "1938-12-31",
+      "location": "Kenora",
+      "sameNameCount": 1
+    },
+    {
+      "id": "FCRXD",
+      "name": "Standard Lake",
+      "ja": "標準湖",
+      "category": "mystery",
+      "province": "ON",
+      "lat": 50.484757,
+      "lon": -91.806123,
+      "bbox": [
+        -91.8261706,
+        50.473206,
+        -91.7857808,
+        50.4969498
+      ],
+      "decision": "1960-05-05",
+      "location": "Kenora",
+      "sameNameCount": 1
+    },
+    {
+      "id": "CBAZV",
+      "name": "Mystery Lake",
+      "ja": "ミステリー湖",
+      "category": "mystery",
+      "province": "NS",
+      "lat": 44.920933,
+      "lon": -63.084397,
+      "bbox": [
+        -63.0927382,
+        44.9142989,
+        -63.0769407,
+        44.9273948
+      ],
+      "decision": "1921-10-14",
+      "location": "Halifax",
+      "sameNameCount": 14
+    },
+    {
+      "id": "HAQSA",
+      "name": "Puzzle Lake",
+      "ja": "パズル湖",
+      "category": "mystery",
+      "province": "SK",
+      "lat": 59.969374,
+      "lon": -105.122845,
+      "bbox": [
+        -105.1450524,
+        59.9207239,
+        -105.0515664,
+        60.009312
+      ],
+      "decision": "1935-01-10",
+      "location": null,
+      "sameNameCount": 6
+    },
+    {
+      "id": "GBUNE",
+      "name": "Riddle Lake",
+      "ja": "なぞなぞ湖",
+      "category": "mystery",
+      "province": "MB",
+      "lat": 58.5709023,
+      "lon": -94.8974469,
+      "bbox": [
+        -94.913358,
+        58.5537108,
+        -94.8820583,
+        58.5861501
+      ],
+      "decision": "2020-09-30",
+      "location": null,
+      "sameNameCount": 1
+    },
+    {
+      "id": "FCJCH",
+      "name": "Question Lake",
+      "ja": "質問湖",
+      "category": "mystery",
+      "province": "ON",
+      "lat": 47.7799,
+      "lon": -84.37905,
+      "bbox": [
+        -84.3924977,
+        47.7679501,
+        -84.3687267,
+        47.7915457
+      ],
+      "decision": "1970-01-19",
+      "location": "Algoma",
+      "sameNameCount": 2
+    },
+    {
+      "id": "CBHZR",
+      "name": "Secret Lake",
+      "ja": "ひみつ湖",
+      "category": "mystery",
+      "province": "NS",
+      "lat": 44.538274,
+      "lon": -63.691987,
+      "bbox": [
+        -63.701669,
+        44.5299722,
+        -63.6832113,
+        44.5466987
+      ],
+      "decision": "1921-03-01",
+      "location": "Halifax",
+      "sameNameCount": 13
+    },
+    {
+      "id": "EIBPL",
+      "name": "Lac Sans Nom",
+      "ja": "名前のない湖（フランス語）",
+      "category": "mystery",
+      "province": "QC",
+      "lat": 45.969204,
+      "lon": -74.42876,
+      "bbox": [
+        -74.4392998,
+        45.9617983,
+        -74.4180339,
+        45.9763626
+      ],
+      "decision": "1968-12-05",
+      "location": "Montcalm; Les Laurentides",
+      "sameNameCount": 9
+    },
+    {
+      "id": "CACXC",
+      "name": "Big Ass Lake",
+      "ja": "デカいケツ湖",
+      "category": "body",
+      "province": "NS",
+      "lat": 44.92555,
+      "lon": -62.932829,
+      "bbox": [
+        -62.9438218,
+        44.9185012,
+        -62.9258523,
+        44.9335158
+      ],
+      "decision": "1953-03-05",
+      "location": "Halifax",
+      "sameNameCount": 1
+    },
+    {
+      "id": "GAEBR",
+      "name": "Buttocks Lake",
+      "ja": "おしり湖",
+      "category": "body",
+      "province": "MB",
+      "lat": 51.75,
+      "lon": -101.05167,
+      "bbox": [
+        -101.0646043,
+        51.7442194,
+        -101.0403062,
+        51.7595385
+      ],
+      "decision": "1977-06-14",
+      "location": "23-32-26-W",
+      "sameNameCount": 1
+    },
+    {
+      "id": "FAUOQ",
+      "name": "Crotch Lake",
+      "ja": "股（またぐら）湖",
+      "category": "body",
+      "province": "ON",
+      "lat": 45.6527778,
+      "lon": -78.0922222,
+      "bbox": [
+        -78.1085362,
+        45.6319252,
+        -78.0760153,
+        45.6729575
+      ],
+      "decision": "1933-12-05",
+      "location": "Nipissing",
+      "sameNameCount": 7
+    },
+    {
+      "id": "HAIQU",
+      "name": "Eyebrow Lake",
+      "ja": "まゆげ湖",
+      "category": "body",
+      "province": "SK",
+      "lat": 50.9333646,
+      "lon": -106.1506047,
+      "bbox": [
+        -106.254916,
+        50.9107835,
+        -106.1310942,
+        51.0058786
+      ],
+      "decision": "1956-11-02",
+      "location": "23-2-W3",
+      "sameNameCount": 1
+    },
+    {
+      "id": "JBOMP",
+      "name": "Beard Lake",
+      "ja": "あごひげ湖",
+      "category": "body",
+      "province": "BC",
+      "lat": 50.714444,
+      "lon": -127.459722,
+      "bbox": [
+        -127.4657304,
+        50.7089291,
+        -127.4534506,
+        50.7199187
+      ],
+      "decision": "1978-08-11",
+      "location": "Rupert Land District",
+      "sameNameCount": 1
+    },
+    {
+      "id": "FAELO",
+      "name": "Bald Lake",
+      "ja": "ハゲ湖",
+      "category": "body",
+      "province": "ON",
+      "lat": 44.92,
+      "lon": -77.8133333,
+      "bbox": [
+        -77.8266292,
+        44.907723,
+        -77.8010118,
+        44.9312145
+      ],
+      "decision": "1947-06-03",
+      "location": "Hastings",
+      "sameNameCount": 1
+    },
+    {
+      "id": "FDDPL",
+      "name": "Wig Lake",
+      "ja": "カツラ湖",
+      "category": "body",
+      "province": "ON",
+      "lat": 49.385,
+      "lon": -87.2430555,
+      "bbox": [
+        -87.272237,
+        49.3583951,
+        -87.2164529,
+        49.4150211
+      ],
+      "decision": "1936-11-10",
+      "location": "Thunder Bay",
+      "sameNameCount": 1
+    },
+    {
+      "id": "FALIA",
+      "name": "Brain Lake",
+      "ja": "脳みそ湖",
+      "category": "body",
+      "province": "ON",
+      "lat": 46.11083,
+      "lon": -78.690112,
+      "bbox": [
+        -78.7040789,
+        46.0979689,
+        -78.6753451,
+        46.1239603
+      ],
+      "decision": "1948-11-08",
+      "location": "Nipissing",
+      "sameNameCount": 3
+    },
+    {
+      "id": "HAEIM",
+      "name": "Guts Lake",
+      "ja": "はらわた湖",
+      "category": "body",
+      "province": "SK",
+      "lat": 59.54389,
+      "lon": -108.678656,
+      "bbox": [
+        -108.6881572,
+        59.5347441,
+        -108.6696478,
+        59.553148
+      ],
+      "decision": "1955-11-03",
+      "location": null,
+      "sameNameCount": 1
+    },
+    {
+      "id": "FCWRD",
+      "name": "Toe Lake",
+      "ja": "つま先湖",
+      "category": "body",
+      "province": "ON",
+      "lat": 47.60794,
+      "lon": -83.23445,
+      "bbox": [
+        -83.2491701,
+        47.5957665,
+        -83.2157979,
+        47.6217077
+      ],
+      "decision": "1952-08-14",
+      "location": "Sudbury",
+      "sameNameCount": 2
+    },
+    {
+      "id": "GAAUW",
+      "name": "Ankle Lake",
+      "ja": "足首湖",
+      "category": "body",
+      "province": "MB",
+      "lat": 53.638056,
+      "lon": -94.654722,
+      "bbox": [
+        -94.7257884,
+        53.5926853,
+        -94.6072428,
+        53.6693511
+      ],
+      "decision": "1972-04-14",
+      "location": null,
+      "sameNameCount": 1
+    },
+    {
+      "id": "FBZWU",
+      "name": "Liver Lake",
+      "ja": "肝臓湖",
+      "category": "body",
+      "province": "ON",
+      "lat": 49.19871,
+      "lon": -87.43127,
+      "bbox": [
+        -87.4444567,
+        49.1763106,
+        -87.3974892,
+        49.2210081
+      ],
+      "decision": "1950-09-07",
+      "location": "Thunder Bay",
+      "sameNameCount": 2
+    },
+    {
+      "id": "IAETA",
+      "name": "Kidney Lake",
+      "ja": "腎臓湖",
+      "category": "body",
+      "province": "AB",
+      "lat": 56.7816667,
+      "lon": -114.5261111,
+      "bbox": [
+        -114.5531864,
+        56.7658313,
+        -114.5010259,
+        56.7987698
+      ],
+      "decision": "1944-10-12",
+      "location": "90-4-W5",
+      "sameNameCount": 17
+    },
+    {
+      "id": "FAYIB",
+      "name": "Pickle Lake",
+      "ja": "ピクルス湖",
+      "category": "food",
+      "province": "ON",
+      "lat": 51.457356,
+      "lon": -90.237125,
+      "bbox": [
+        -90.3023271,
+        51.4219095,
+        -90.1849782,
+        51.489757
+      ],
+      "decision": "1948-08-05",
+      "location": "Kenora",
+      "sameNameCount": 5
+    },
+    {
+      "id": "FEGDC",
+      "name": "Bacon Lake",
+      "ja": "ベーコン湖",
+      "category": "food",
+      "province": "ON",
+      "lat": 45.881735,
+      "lon": -79.349992,
+      "bbox": [
+        -79.3637747,
+        45.8695719,
+        -79.3371843,
+        45.8937361
+      ],
+      "decision": "1931-12-01",
+      "location": "Parry Sound",
+      "sameNameCount": 6
+    },
+    {
+      "id": "FDRDL",
+      "name": "Pancake Lake",
+      "ja": "パンケーキ湖",
+      "category": "food",
+      "province": "ON",
+      "lat": 48.116693,
+      "lon": -79.713394,
+      "bbox": [
+        -79.7234884,
+        48.1098828,
+        -79.7034889,
+        48.1233823
+      ],
+      "decision": "1927-05-03",
+      "location": "Timiskaming",
+      "sameNameCount": 5
+    },
+    {
+      "id": "FEAUE",
+      "name": "Sausage Lake",
+      "ja": "ソーセージ湖",
+      "category": "food",
+      "province": "ON",
+      "lat": 45.959509,
+      "lon": -79.3034,
+      "bbox": [
+        -79.3227592,
+        45.9407372,
+        -79.2855098,
+        45.9779852
+      ],
+      "decision": "1931-12-01",
+      "location": "Parry Sound",
+      "sameNameCount": 7
+    },
+    {
+      "id": "FCHUS",
+      "name": "Porridge Lake",
+      "ja": "おかゆ湖",
+      "category": "food",
+      "province": "ON",
+      "lat": 45.334931,
+      "lon": -78.838409,
+      "bbox": [
+        -78.8491561,
+        45.3264909,
+        -78.8281024,
+        45.3440554
+      ],
+      "decision": "1957-06-06",
+      "location": "Haliburton",
+      "sameNameCount": 2
+    },
+    {
+      "id": "FAZMP",
+      "name": "Doughnut Lake",
+      "ja": "ドーナツ湖",
+      "category": "food",
+      "province": "ON",
+      "lat": 49.521894,
+      "lon": -87.941549,
+      "bbox": [
+        -87.9523495,
+        49.5133329,
+        -87.9312894,
+        49.5306185
+      ],
+      "decision": "1950-06-02",
+      "location": "Thunder Bay",
+      "sameNameCount": 3
+    },
+    {
+      "id": "FBJLJ",
+      "name": "Gravy Lake",
+      "ja": "グレイビーソース湖",
+      "category": "food",
+      "province": "ON",
+      "lat": 45.9305556,
+      "lon": -83.2019445,
+      "bbox": [
+        -83.2130008,
+        45.922689,
+        -83.1938144,
+        45.9418324
+      ],
+      "decision": "1976-01-07",
+      "location": "Manitoulin",
+      "sameNameCount": 1
+    },
+    {
+      "id": "FBUFD",
+      "name": "Ketchup Lake",
+      "ja": "ケチャップ湖",
+      "category": "food",
+      "province": "ON",
+      "lat": 48.893841,
+      "lon": -85.590214,
+      "bbox": [
+        -85.6081794,
+        48.8733256,
+        -85.5730298,
+        48.9119571
+      ],
+      "decision": "1956-03-01",
+      "location": "Thunder Bay",
+      "sameNameCount": 1
+    },
+    {
+      "id": "LAQIF",
+      "name": "Mustard Lake",
+      "ja": "マスタード湖",
+      "category": "food",
+      "province": "NT",
+      "lat": 62.0001129,
+      "lon": -120.0847977,
+      "bbox": [
+        -120.1485659,
+        61.9658071,
+        -120.0349646,
+        62.0560067
+      ],
+      "decision": "1951-09-06",
+      "location": "Mackenzie",
+      "sameNameCount": 2
+    },
+    {
+      "id": "GALYN",
+      "name": "Jelly Lake",
+      "ja": "ゼリー湖",
+      "category": "food",
+      "province": "MB",
+      "lat": 55.013889,
+      "lon": -99.618333,
+      "bbox": [
+        -99.6345892,
+        54.9964689,
+        -99.6028068,
+        55.0303929
+      ],
+      "decision": "1970-05-19",
+      "location": "36-69-15-W",
+      "sameNameCount": 1
+    },
+    {
+      "id": "FAESH",
+      "name": "Banana Lake",
+      "ja": "バナナ湖",
+      "category": "food",
+      "province": "ON",
+      "lat": 49.2247222,
+      "lon": -84.8816666,
+      "bbox": [
+        -84.8994638,
+        49.2075078,
+        -84.8621469,
+        49.2412206
+      ],
+      "decision": "1952-05-01",
+      "location": "Algoma",
+      "sameNameCount": 16
+    },
+    {
+      "id": "FCYCJ",
+      "name": "Turnip Lake",
+      "ja": "カブ湖",
+      "category": "food",
+      "province": "ON",
+      "lat": 47.5486111,
+      "lon": -81.6586111,
+      "bbox": [
+        -81.667866,
+        47.5379876,
+        -81.6491633,
+        47.5580326
+      ],
+      "decision": "1950-04-06",
+      "location": "Sudbury",
+      "sameNameCount": 3
+    },
+    {
+      "id": "FANKW",
+      "name": "Butter Lake",
+      "ja": "バター湖",
+      "category": "food",
+      "province": "ON",
+      "lat": 47.2052778,
+      "lon": -84.4261111,
+      "bbox": [
+        -84.4351422,
+        47.1984608,
+        -84.4174686,
+        47.2123963
+      ],
+      "decision": "1952-07-03",
+      "location": "Algoma",
+      "sameNameCount": 2
+    },
+    {
+      "id": "FBRIE",
+      "name": "Jam Lake",
+      "ja": "ジャム湖",
+      "category": "food",
+      "province": "ON",
+      "lat": 48.768122,
+      "lon": -80.150555,
+      "bbox": [
+        -80.1630611,
+        48.7547128,
+        -80.1380493,
+        48.7821249
+      ],
+      "decision": "1949-05-05",
+      "location": "Cochrane",
+      "sameNameCount": 2
+    },
+    {
+      "id": "FDQHZ",
+      "name": "Pie Lake",
+      "ja": "パイ湖",
+      "category": "food",
+      "province": "ON",
+      "lat": 47.6702831,
+      "lon": -84.0076766,
+      "bbox": [
+        -84.0240535,
+        47.656249,
+        -83.9926913,
+        47.6871645
+      ],
+      "decision": "1952-07-03",
+      "location": "Algoma",
+      "sameNameCount": 2
+    },
+    {
+      "id": "JCASI",
+      "name": "Lunch Lake",
+      "ja": "ランチ湖",
+      "category": "food",
+      "province": "BC",
+      "lat": 51.820833,
+      "lon": -124.476944,
+      "bbox": [
+        -124.4941703,
+        51.8044386,
+        -124.4606746,
+        51.8379771
+      ],
+      "decision": "1950-04-06",
+      "location": "Range 2 Coast Land District",
+      "sameNameCount": 10
+    },
+    {
+      "id": "FAWUA",
+      "name": "Dinner Lake",
+      "ja": "ディナー湖",
+      "category": "food",
+      "province": "ON",
+      "lat": 46.3875,
+      "lon": -79.1213889,
+      "bbox": [
+        -79.1280626,
+        46.3797837,
+        -79.1139109,
+        46.3943966
+      ],
+      "decision": "1933-10-03",
+      "location": "Nipissing",
+      "sameNameCount": 4
+    },
+    {
+      "id": "FDCXA",
+      "name": "Whiskey Lake",
+      "ja": "ウイスキー湖",
+      "category": "drink",
+      "province": "ON",
+      "lat": 46.4341079,
+      "lon": -82.344181,
+      "bbox": [
+        -82.3971099,
+        46.3894612,
+        -82.2995302,
+        46.4982978
+      ],
+      "decision": "1956-07-05",
+      "location": "Algoma",
+      "sameNameCount": 4
+    },
+    {
+      "id": "FBHMF",
+      "name": "Gin Lake",
+      "ja": "ジン湖",
+      "category": "drink",
+      "province": "ON",
+      "lat": 45.0583333,
+      "lon": -77.5547222,
+      "bbox": [
+        -77.5771317,
+        45.0397351,
+        -77.5329918,
+        45.0761601
+      ],
+      "decision": "1962-12-31",
+      "location": "Hastings",
+      "sameNameCount": 1
+    },
+    {
+      "id": "FAGRR",
+      "name": "Beer Lake",
+      "ja": "ビール湖",
+      "category": "drink",
+      "province": "ON",
+      "lat": 44.9338889,
+      "lon": -78.8088889,
+      "bbox": [
+        -78.8290423,
+        44.9146781,
+        -78.7959801,
+        44.9493253
+      ],
+      "decision": "1953-11-05",
+      "location": "Haliburton",
+      "sameNameCount": 2
+    },
+    {
+      "id": "CBGTI",
+      "name": "Rum Lake",
+      "ja": "ラム酒湖",
+      "category": "drink",
+      "province": "NS",
+      "lat": 44.973,
+      "lon": -62.784138,
+      "bbox": [
+        -62.7941682,
+        44.9650435,
+        -62.7742103,
+        44.9821923
+      ],
+      "decision": "1953-03-05",
+      "location": "Halifax",
+      "sameNameCount": 3
+    },
+    {
+      "id": "IASTD",
+      "name": "Diaper Lake",
+      "ja": "おむつ湖",
+      "category": "stuff",
+      "province": "AB",
+      "lat": 56.4386111,
+      "lon": -113.3505556,
+      "bbox": [
+        -113.3705556,
+        56.4186111,
+        -113.3305556,
+        56.4586111
+      ],
+      "decision": "1991-10-17",
+      "location": "11,12-86-22-W4",
+      "sameNameCount": 1
+    },
+    {
+      "id": "FDREO",
+      "name": "Pants Lake",
+      "ja": "ズボン湖",
+      "category": "stuff",
+      "province": "ON",
+      "lat": 46.6536112,
+      "lon": -84.2525,
+      "bbox": [
+        -84.2628487,
+        46.642538,
+        -84.242158,
+        46.6638192
+      ],
+      "decision": "1939-12-12",
+      "location": "Algoma",
+      "sameNameCount": 2
+    },
+    {
+      "id": "GAZSP",
+      "name": "Sock Lake",
+      "ja": "くつした湖",
+      "category": "stuff",
+      "province": "MB",
+      "lat": 54.866389,
+      "lon": -100.06306,
+      "bbox": [
+        -100.0723468,
+        54.8568194,
+        -100.0547611,
+        54.8765624
+      ],
+      "decision": "1948-01-06",
+      "location": "1,12-68-18-W",
+      "sameNameCount": 5
+    },
+    {
+      "id": "LAXQX",
+      "name": "Teapot Lake",
+      "ja": "ティーポット湖",
+      "category": "stuff",
+      "province": "NT",
+      "lat": 66.0836073,
+      "lon": -117.9182937,
+      "bbox": [
+        -117.9382937,
+        66.0636073,
+        -117.8982937,
+        66.1036073
+      ],
+      "decision": "1949-02-04",
+      "location": "Mackenzie",
+      "sameNameCount": 7
+    },
+    {
+      "id": "CANFM",
+      "name": "Frying Pan Lake",
+      "ja": "フライパン湖",
+      "category": "stuff",
+      "province": "NS",
+      "lat": 44.792265,
+      "lon": -63.522527,
+      "bbox": [
+        -63.5288108,
+        44.7832537,
+        -63.5145581,
+        44.799861
+      ],
+      "decision": "1963-06-26",
+      "location": "Halifax",
+      "sameNameCount": 4
+    },
+    {
+      "id": "HAHMR",
+      "name": "Pillow Lake",
+      "ja": "まくら湖",
+      "category": "stuff",
+      "province": "SK",
+      "lat": 56.258981,
+      "lon": -103.874092,
+      "bbox": [
+        -103.882293,
+        56.2491327,
+        -103.8647419,
+        56.2673179
+      ],
+      "decision": "1932-07-06",
+      "location": null,
+      "sameNameCount": 1
+    },
+    {
+      "id": "FEERE",
+      "name": "Blanket Lake",
+      "ja": "毛布湖",
+      "category": "stuff",
+      "province": "ON",
+      "lat": 46.671223,
+      "lon": -80.403812,
+      "bbox": [
+        -80.4190779,
+        46.6598659,
+        -80.3909122,
+        46.6814456
+      ],
+      "decision": "1984-01-17",
+      "location": "Sudbury",
+      "sameNameCount": 1
+    },
+    {
+      "id": "FAYFK",
+      "name": "Mug Lake",
+      "ja": "マグカップ湖",
+      "category": "stuff",
+      "province": "ON",
+      "lat": 49.099298,
+      "lon": -90.085633,
+      "bbox": [
+        -90.1092502,
+        49.0798789,
+        -90.06355,
+        49.1228652
+      ],
+      "decision": "1930-10-17",
+      "location": "Thunder Bay",
+      "sameNameCount": 3
+    },
+    {
+      "id": "FALVK",
+      "name": "Broken Paddle Lake",
+      "ja": "折れたパドル湖",
+      "category": "stuff",
+      "province": "ON",
+      "lat": 47.6769,
+      "lon": -84.40906,
+      "bbox": [
+        -84.4186473,
+        47.6658566,
+        -84.3985005,
+        47.6883429
+      ],
+      "decision": "1976-03-26",
+      "location": "Algoma",
+      "sameNameCount": 1
+    },
+    {
+      "id": "FDVLN",
+      "name": "Monday Lake",
+      "ja": "月曜日湖",
+      "category": "calendar",
+      "province": "ON",
+      "lat": 48.734536,
+      "lon": -89.216623,
+      "bbox": [
+        -89.2380485,
+        48.7236296,
+        -89.1842372,
+        48.7470375
+      ],
+      "decision": "1936-12-08",
+      "location": "Thunder Bay",
+      "sameNameCount": 2
+    },
+    {
+      "id": "FCXWM",
+      "name": "Tuesday Lake",
+      "ja": "火曜日湖",
+      "category": "calendar",
+      "province": "ON",
+      "lat": 49.112335,
+      "lon": -89.483683,
+      "bbox": [
+        -89.4945752,
+        49.1022564,
+        -89.4721233,
+        49.1220071
+      ],
+      "decision": "1935-11-18",
+      "location": "Thunder Bay",
+      "sameNameCount": 1
+    },
+    {
+      "id": "JAIBB",
+      "name": "Friday Lake",
+      "ja": "金曜日湖",
+      "category": "calendar",
+      "province": "BC",
+      "lat": 55.341111,
+      "lon": -126.350556,
+      "bbox": [
+        -126.381503,
+        55.322226,
+        -126.3230476,
+        55.3634891
+      ],
+      "decision": "1938-03-01",
+      "location": "Cassiar Land District",
+      "sameNameCount": 7
+    },
+    {
+      "id": "JBEPP",
+      "name": "Saturday Lake",
+      "ja": "土曜日湖",
+      "category": "calendar",
+      "province": "BC",
+      "lat": 54.871667,
+      "lon": -126.418611,
+      "bbox": [
+        -126.4285469,
+        54.8631731,
+        -126.4086351,
+        54.8801095
+      ],
+      "decision": "1936-10-06",
+      "location": "Coast Land District",
+      "sameNameCount": 6
+    },
+    {
+      "id": "CBLBW",
+      "name": "Sunday Lake",
+      "ja": "日曜日湖",
+      "category": "calendar",
+      "province": "NS",
+      "lat": 44.108927,
+      "lon": -65.789253,
+      "bbox": [
+        -65.8025171,
+        44.0982166,
+        -65.7786977,
+        44.1249744
+      ],
+      "decision": "1931-12-17",
+      "location": "Yarmouth",
+      "sameNameCount": 16
+    },
+    {
+      "id": "FAIVL",
+      "name": "Birthday Lake",
+      "ja": "誕生日湖",
+      "category": "calendar",
+      "province": "ON",
+      "lat": 46.549985,
+      "lon": -82.826885,
+      "bbox": [
+        -82.8414739,
+        46.5347937,
+        -82.8117951,
+        46.559716
+      ],
+      "decision": "1952-12-11",
+      "location": "Algoma",
+      "sameNameCount": 1
+    },
+    {
+      "id": "GAEZL",
+      "name": "Christmas Lake",
+      "ja": "クリスマス湖",
+      "category": "calendar",
+      "province": "MB",
+      "lat": 58.728889,
+      "lon": -93.7075,
+      "bbox": [
+        -93.7410134,
+        58.6970794,
+        -93.6738826,
+        58.7582454
+      ],
+      "decision": "1948-05-04",
+      "location": null,
+      "sameNameCount": 7
+    },
+    {
+      "id": "JCBPO",
+      "name": "New Year Lake",
+      "ja": "新年湖",
+      "category": "calendar",
+      "province": "BC",
+      "lat": 53.569444,
+      "lon": -132.113333,
+      "bbox": [
+        -132.1235664,
+        53.5600429,
+        -132.1031607,
+        53.5790923
+      ],
+      "decision": "1954-12-02",
+      "location": "Queen Charlotte Land District",
+      "sameNameCount": 2
+    },
+    {
+      "id": "JACIL",
+      "name": "Easter Lake",
+      "ja": "イースター湖",
+      "category": "calendar",
+      "province": "BC",
+      "lat": 49.436667,
+      "lon": -126.176667,
+      "bbox": [
+        -126.2062228,
+        49.4252295,
+        -126.1484868,
+        49.446649
+      ],
+      "decision": "1947-07-03",
+      "location": "Clayoquot Land District",
+      "sameNameCount": 4
+    },
+    {
+      "id": "FCZKS",
+      "name": "Valentine Lake",
+      "ja": "バレンタイン湖",
+      "category": "calendar",
+      "province": "ON",
+      "lat": 49.7138889,
+      "lon": -84.055,
+      "bbox": [
+        -84.07248,
+        49.7026613,
+        -84.0425119,
+        49.7261466
+      ],
+      "decision": "1952-05-01",
+      "location": "Cochrane",
+      "sameNameCount": 7
+    },
+    {
+      "id": "JBFBH",
+      "name": "Holiday Lake",
+      "ja": "休日湖",
+      "category": "calendar",
+      "province": "BC",
+      "lat": 50.702222,
+      "lon": -118.7125,
+      "bbox": [
+        -118.7212063,
+        50.6938021,
+        -118.7035837,
+        50.7113717
+      ],
+      "decision": "1974-05-08",
+      "location": "Kamloops Division Yale Land District",
+      "sameNameCount": 2
+    },
+    {
+      "id": "FEAQT",
+      "name": "Santa Lake",
+      "ja": "サンタ湖",
+      "category": "calendar",
+      "province": "ON",
+      "lat": 45.39332,
+      "lon": -79.843811,
+      "bbox": [
+        -79.8597463,
+        45.386902,
+        -79.8290071,
+        45.4002789
+      ],
+      "decision": "1958-11-06",
+      "location": "Parry Sound",
+      "sameNameCount": 1
+    },
+    {
+      "id": "JBMUG",
+      "name": "Snowman Lake",
+      "ja": "雪だるま湖",
+      "category": "calendar",
+      "province": "BC",
+      "lat": 50.893333,
+      "lon": -117.065833,
+      "bbox": [
+        -117.0760766,
+        50.8839754,
+        -117.055664,
+        50.9030783
+      ],
+      "decision": "1965-10-06",
+      "location": "Kootenay Land District",
+      "sameNameCount": 1
+    },
+    {
+      "id": "FCVBE",
+      "name": "Tax Lake",
+      "ja": "税金湖",
+      "category": "people",
+      "province": "ON",
+      "lat": 50.048497,
+      "lon": -92.441609,
+      "bbox": [
+        -92.455591,
+        50.0416332,
+        -92.4276631,
+        50.0553781
+      ],
+      "decision": "1973-07-06",
+      "location": "Kenora",
+      "sameNameCount": 1
+    },
+    {
+      "id": "FAWZU",
+      "name": "Doctor Lake",
+      "ja": "お医者さん湖",
+      "category": "people",
+      "province": "ON",
+      "lat": 44.86,
+      "lon": -76.2361111,
+      "bbox": [
+        -76.2455646,
+        44.8529921,
+        -76.2264202,
+        44.8672409
+      ],
+      "decision": "1927-12-06",
+      "location": "Lanark",
+      "sameNameCount": 4
+    },
+    {
+      "id": "FAETO",
+      "name": "Banker Lake",
+      "ja": "銀行員湖",
+      "category": "people",
+      "province": "ON",
+      "lat": 44.495933,
+      "lon": -77.526456,
+      "bbox": [
+        -77.5363907,
+        44.4852813,
+        -77.5161677,
+        44.5056262
+      ],
+      "decision": "1932-11-03",
+      "location": "Hastings",
+      "sameNameCount": 1
+    },
+    {
+      "id": "CBLPL",
+      "name": "Thief Lake",
+      "ja": "どろぼう湖",
+      "category": "people",
+      "province": "NS",
+      "lat": 44.767583,
+      "lon": -63.272222,
+      "bbox": [
+        -63.2818496,
+        44.758424,
+        -63.2628555,
+        44.7763477
+      ],
+      "decision": "1921-10-14",
+      "location": "Halifax",
+      "sameNameCount": 1
+    },
+    {
+      "id": "GBGRG",
+      "name": "Outlaw Lake",
+      "ja": "ならず者湖",
+      "category": "people",
+      "province": "MB",
+      "lat": 54.854722,
+      "lon": -98.983333,
+      "bbox": [
+        -99.0033461,
+        54.8366781,
+        -98.9633466,
+        54.8728991
+      ],
+      "decision": "1990-05-01",
+      "location": "31-67-10-W1; 6-68-10-W1; 1-68-11-W1",
+      "sameNameCount": 1
+    },
+    {
+      "id": "FDEPF",
+      "name": "Wizard Lake",
+      "ja": "魔法使い湖",
+      "category": "fantasy",
+      "province": "ON",
+      "lat": 47.731338,
+      "lon": -81.774767,
+      "bbox": [
+        -81.791259,
+        47.7022367,
+        -81.7604633,
+        47.7656707
+      ],
+      "decision": "1950-04-06",
+      "location": "Sudbury",
+      "sameNameCount": 4
+    },
+    {
+      "id": "HARIT",
+      "name": "Dragon Lake",
+      "ja": "ドラゴン湖",
+      "category": "fantasy",
+      "province": "SK",
+      "lat": 59.969779,
+      "lon": -109.399366,
+      "bbox": [
+        -109.4504394,
+        59.9429741,
+        -109.3517921,
+        59.9964533
+      ],
+      "decision": "1944-11-28",
+      "location": null,
+      "sameNameCount": 8
+    },
+    {
+      "id": "FCLME",
+      "name": "Rocket Lake",
+      "ja": "ロケット湖",
+      "category": "fantasy",
+      "province": "ON",
+      "lat": 48.1677777,
+      "lon": -83.7622222,
+      "bbox": [
+        -83.7731008,
+        48.1542027,
+        -83.7511697,
+        48.1815621
+      ],
+      "decision": "1954-10-07",
+      "location": "Sudbury",
+      "sameNameCount": 1
+    },
+    {
+      "id": "IAGDR",
+      "name": "Bingo Lake",
+      "ja": "ビンゴ湖",
+      "category": "fantasy",
+      "province": "AB",
+      "lat": 56.17,
+      "lon": -118.3222222,
+      "bbox": [
+        -118.3331484,
+        56.1619749,
+        -118.3105003,
+        56.1780583
+      ],
+      "decision": "1949-04-07",
+      "location": "83-2,3-W6",
+      "sameNameCount": 2
+    },
+    {
+      "id": "HABET",
+      "name": "Jackpot Lake",
+      "ja": "大当たり湖",
+      "category": "fantasy",
+      "province": "SK",
+      "lat": 59.7001819,
+      "lon": -105.3173339,
+      "bbox": [
+        -105.3949785,
+        59.6421795,
+        -105.2789377,
+        59.7181923
+      ],
+      "decision": "1935-01-10",
+      "location": null,
+      "sameNameCount": 4
+    },
+    {
+      "id": "FBRWE",
+      "name": "Jinx Lake",
+      "ja": "ジンクス湖",
+      "category": "fantasy",
+      "province": "ON",
+      "lat": 48.277816,
+      "lon": -90.424272,
+      "bbox": [
+        -90.4407017,
+        48.2560882,
+        -90.4060478,
+        48.2985418
+      ],
+      "decision": "1936-10-06",
+      "location": "Thunder Bay",
+      "sameNameCount": 3
+    },
+    {
+      "id": "CALKO",
+      "name": "Eureka Lake",
+      "ja": "ひらめいた！湖",
+      "category": "fantasy",
+      "province": "NS",
+      "lat": 44.806969,
+      "lon": -63.41811,
+      "bbox": [
+        -63.4246755,
+        44.8003488,
+        -63.4115124,
+        44.8140149
+      ],
+      "decision": "1921-10-14",
+      "location": "Halifax",
+      "sameNameCount": 5
+    },
+    {
+      "id": "LAOUU",
+      "name": "Man Drowned Himself Lake",
+      "ja": "男が身を投げた湖",
+      "category": "spooky",
+      "province": "NT",
+      "lat": 65.6932,
+      "lon": -123.2143,
+      "bbox": [
+        -123.3093479,
+        65.6543575,
+        -123.167952,
+        65.745174
+      ],
+      "decision": "1981-04-10",
+      "location": "Mackenzie",
+      "sameNameCount": 1
+    },
+    {
+      "id": "GAGGG",
+      "name": "Dead Man Lake",
+      "ja": "死人湖",
+      "category": "spooky",
+      "province": "MB",
+      "lat": 51.327222,
+      "lon": -100.84972,
+      "bbox": [
+        -100.8597639,
+        51.31864,
+        -100.8431908,
+        51.3350595
+      ],
+      "decision": "1977-05-16",
+      "location": "24-27-25-W",
+      "sameNameCount": 1
+    },
+    {
+      "id": "CAQCW",
+      "name": "Hell Lake",
+      "ja": "地獄湖",
+      "category": "spooky",
+      "province": "NS",
+      "lat": 44.244236,
+      "lon": -64.601858,
+      "bbox": [
+        -64.6217292,
+        44.2280488,
+        -64.5821022,
+        44.2627016
+      ],
+      "decision": "1937-12-07",
+      "location": "Lunenburg",
+      "sameNameCount": 1
+    },
+    {
+      "id": "CBIXJ",
+      "name": "Skull Lake",
+      "ja": "ドクロ湖",
+      "category": "spooky",
+      "province": "NS",
+      "lat": 44.819969,
+      "lon": -63.043923,
+      "bbox": [
+        -63.0641863,
+        44.8081583,
+        -63.0307463,
+        44.8342924
+      ],
+      "decision": "1921-10-14",
+      "location": "Halifax",
+      "sameNameCount": 9
+    },
+    {
+      "id": "HANDX",
+      "name": "Old Wives Lake",
+      "ja": "老婆たちの湖",
+      "category": "spooky",
+      "province": "SK",
+      "lat": 50.1000297,
+      "lon": -106.0005867,
+      "bbox": [
+        -106.2139243,
+        49.9977836,
+        -105.7891735,
+        50.1796991
+      ],
+      "decision": "1953-12-03",
+      "location": null,
+      "sameNameCount": 1
+    },
+    {
+      "id": "GAVFK",
+      "name": "Pekwachnamaykoskwaskwaypinwanik Lake",
+      "ja": "野生のマスを釣り針で釣る場所（クリー語）",
+      "category": "long",
+      "note": "31文字。カナダで最も長い地名とされる。クリー語で「野生のマスを釣り針で釣る場所」という意味と伝えられる。",
+      "province": "MB",
+      "lat": 54.028333,
+      "lon": -93.533333,
+      "bbox": [
+        -93.6102043,
+        53.9931156,
+        -93.4552995,
+        54.0507428
+      ],
+      "decision": "1978-07-06",
+      "location": null,
+      "sameNameCount": 1
+    }
+  ],
+  "fake": [
+    {
+      "name": "Worthless Lake",
+      "ja": "無価値湖",
+      "category": "insult",
+      "rivals": [
+        "Useless Lake"
+      ],
+      "nearMisses": [
+        {
+          "id": "JBQVA",
+          "name": "Worthless Creek",
+          "concise": "RIV",
+          "province": "BC"
+        }
+      ]
+    },
+    {
+      "name": "Pointless Lake",
+      "ja": "無意味湖",
+      "category": "insult",
+      "rivals": [
+        "Useless Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Hopeless Lake",
+      "ja": "見込みなし湖",
+      "category": "mood",
+      "rivals": [
+        "Useless Lake",
+        "Misery Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Nonsense Lake",
+      "ja": "ナンセンス湖",
+      "category": "insult",
+      "rivals": [
+        "Odd Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Insane Lake",
+      "ja": "正気じゃない湖",
+      "category": "insult",
+      "rivals": [
+        "Crazy Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Oops Lake",
+      "ja": "おっと湖",
+      "category": "insult",
+      "rivals": [
+        "Mistake Lake",
+        "Blunder Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Whoops Lake",
+      "ja": "しまった湖",
+      "category": "insult",
+      "rivals": [
+        "Mistake Lake",
+        "Error Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Fiasco Lake",
+      "ja": "大コケ湖",
+      "category": "insult",
+      "rivals": [
+        "Blunder Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Flop Lake",
+      "ja": "スベった湖",
+      "category": "insult",
+      "rivals": [
+        "Dud Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Darn Lake",
+      "ja": "くそっ（控えめ）湖",
+      "category": "insult",
+      "rivals": [
+        "Damn Lake",
+        "Heck Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Cheater Lake",
+      "ja": "ズル湖",
+      "category": "people",
+      "rivals": [
+        "Thief Lake",
+        "Outlaw Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Whatever Lake",
+      "ja": "どうでもいい湖",
+      "category": "pointer",
+      "rivals": [
+        "Okay Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Maybe Lake",
+      "ja": "たぶん湖",
+      "category": "pointer",
+      "rivals": [
+        "Okay Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Eh Lake",
+      "ja": "エー湖",
+      "category": "pointer",
+      "rivals": [
+        "Okay Lake",
+        "Haha Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Huh Lake",
+      "ja": "はぁ？湖",
+      "category": "pointer",
+      "rivals": [
+        "Haha Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Hoho Lake",
+      "ja": "ホホ湖",
+      "category": "pointer",
+      "rivals": [
+        "Haha Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Hehe Lake",
+      "ja": "へへ湖",
+      "category": "pointer",
+      "rivals": [
+        "Haha Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Who Lake",
+      "ja": "だれ湖",
+      "category": "pointer",
+      "rivals": [
+        "Where Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "What Lake",
+      "ja": "なに湖",
+      "category": "pointer",
+      "rivals": [
+        "Where Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Nowhere Lake",
+      "ja": "どこでもない湖",
+      "category": "pointer",
+      "rivals": [
+        "Where Lake"
+      ],
+      "nearMisses": [
+        {
+          "id": "FAYDS",
+          "name": "Nowhere Island",
+          "concise": "ISL",
+          "province": "ON"
+        }
+      ]
+    },
+    {
+      "name": "Somewhere Lake",
+      "ja": "どこか湖",
+      "category": "pointer",
+      "rivals": [
+        "Where Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Goodbye Lake",
+      "ja": "グッバイ湖",
+      "category": "pointer",
+      "rivals": [
+        "Bye Lake",
+        "Farewell Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Hi Lake",
+      "ja": "ハイ湖",
+      "category": "pointer",
+      "rivals": [
+        "Hello Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Goodnight Lake",
+      "ja": "おやすみ湖",
+      "category": "pointer",
+      "rivals": [
+        "Sleepy Lake",
+        "Hello Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Thank You Lake",
+      "ja": "ありがとう湖",
+      "category": "pointer",
+      "rivals": [
+        "Welcome Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Next Lake",
+      "ja": "次の湖",
+      "category": "pointer",
+      "rivals": [
+        "Another Lake",
+        "Other Lake"
+      ],
+      "nearMisses": [
+        {
+          "id": "JAZMS",
+          "name": "Next Creek",
+          "concise": "RIV",
+          "province": "BC"
+        },
+        {
+          "id": "ACRHJ",
+          "name": "Next Hill",
+          "concise": "MTN",
+          "province": "NL"
+        }
+      ]
+    },
+    {
+      "name": "Yet Another Lake",
+      "ja": "さらにもう一つの湖",
+      "category": "pointer",
+      "rivals": [
+        "And Another Lake",
+        "Another Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "One More Lake",
+      "ja": "もう一個湖",
+      "category": "pointer",
+      "rivals": [
+        "And Another Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Still Another Lake",
+      "ja": "まだもう一つの湖",
+      "category": "pointer",
+      "rivals": [
+        "And Another Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Same Lake",
+      "ja": "同じ湖",
+      "category": "pointer",
+      "rivals": [
+        "This Lake",
+        "That Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Neither Lake",
+      "ja": "どっちでもない湖",
+      "category": "pointer",
+      "rivals": [
+        "This Lake",
+        "That Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Nobody Lake",
+      "ja": "だれもいない湖",
+      "category": "pointer",
+      "rivals": [
+        "Your Lake",
+        "My Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Finally Lake",
+      "ja": "やっと湖",
+      "category": "pointer",
+      "rivals": [
+        "Almost Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Answer Lake",
+      "ja": "答え湖",
+      "category": "mystery",
+      "rivals": [
+        "Question Lake",
+        "Riddle Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Nothing Lake",
+      "ja": "なにもない湖",
+      "category": "mystery",
+      "rivals": [
+        "Blank Lake"
+      ],
+      "nearMisses": [
+        {
+          "id": "ELAXX",
+          "name": "Lac Good for Nothing",
+          "concise": "LAKE",
+          "province": "QC"
+        },
+        {
+          "id": "AAQBD",
+          "name": "Nothing Bay",
+          "concise": "BAY",
+          "province": "NL"
+        }
+      ]
+    },
+    {
+      "name": "Empty Lake",
+      "ja": "からっぽ湖",
+      "category": "mystery",
+      "rivals": [
+        "Blank Lake"
+      ],
+      "nearMisses": [
+        {
+          "id": "AAGMR",
+          "name": "Empty Basket Cove",
+          "concise": "BAY",
+          "province": "NL"
+        }
+      ]
+    },
+    {
+      "name": "Untitled Lake",
+      "ja": "無題湖",
+      "category": "mystery",
+      "rivals": [
+        "Nameless Lake",
+        "No Name Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Generic Lake",
+      "ja": "汎用湖",
+      "category": "mystery",
+      "rivals": [
+        "Standard Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Typical Lake",
+      "ja": "典型的な湖",
+      "category": "mystery",
+      "rivals": [
+        "Standard Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Ordinary Lake",
+      "ja": "平凡湖",
+      "category": "mystery",
+      "rivals": [
+        "Standard Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Normal Lake",
+      "ja": "ノーマル湖",
+      "category": "mystery",
+      "rivals": [
+        "Standard Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Average Lake",
+      "ja": "平均的な湖",
+      "category": "mystery",
+      "rivals": [
+        "Standard Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Basic Lake",
+      "ja": "ベーシック湖",
+      "category": "mystery",
+      "rivals": [
+        "Standard Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Gloom Lake",
+      "ja": "憂うつ湖",
+      "category": "mood",
+      "rivals": [
+        "Misery Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Agony Lake",
+      "ja": "苦悶湖",
+      "category": "mood",
+      "rivals": [
+        "Misery Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Grumpy Lake",
+      "ja": "不機嫌湖",
+      "category": "mood",
+      "rivals": [
+        "Crying Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Grouch Lake",
+      "ja": "気むずかし屋湖",
+      "category": "mood",
+      "rivals": [
+        "Rude Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Cranky Lake",
+      "ja": "イライラ湖",
+      "category": "mood",
+      "rivals": [
+        "Rude Lake"
+      ],
+      "nearMisses": [
+        {
+          "id": "AAVNV",
+          "name": "Upper Cranky Point",
+          "concise": "CAPE",
+          "province": "NL"
+        },
+        {
+          "id": "AAETD",
+          "name": "Cranky Point",
+          "concise": "CAPE",
+          "province": "NL"
+        }
+      ]
+    },
+    {
+      "name": "Smelly Lake",
+      "ja": "におう湖",
+      "category": "mood",
+      "rivals": [
+        "Stinky Lake",
+        "Rotten Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Giggle Lake",
+      "ja": "くすくす湖",
+      "category": "mood",
+      "rivals": [
+        "Laughing Lake",
+        "Tickle Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Weeping Lake",
+      "ja": "すすり泣き湖",
+      "category": "mood",
+      "rivals": [
+        "Crying Lake"
+      ],
+      "nearMisses": [
+        {
+          "id": "OARRZ",
+          "name": "Weeping Glacier",
+          "concise": "GLAC",
+          "province": "NU"
+        },
+        {
+          "id": "IAPGE",
+          "name": "Weeping Wall",
+          "concise": "CLF",
+          "province": "AB"
+        },
+        {
+          "id": "JCYGS",
+          "name": "Weeping Willy Creek",
+          "concise": "RIV",
+          "province": "BC"
+        }
+      ]
+    },
+    {
+      "name": "Starving Lake",
+      "ja": "飢え死に湖",
+      "category": "mood",
+      "rivals": [
+        "Hungry Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Sweaty Lake",
+      "ja": "汗だく湖",
+      "category": "mood",
+      "rivals": [
+        "Thirsty Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Snore Lake",
+      "ja": "いびき湖",
+      "category": "mood",
+      "rivals": [
+        "Sleepy Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Yawn Lake",
+      "ja": "あくび湖",
+      "category": "mood",
+      "rivals": [
+        "Sleepy Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Snooze Lake",
+      "ja": "二度寝湖",
+      "category": "mood",
+      "rivals": [
+        "Sleepy Lake",
+        "Pillow Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Kissing Lake",
+      "ja": "キス湖",
+      "category": "mood",
+      "rivals": [
+        "Tickle Lake"
+      ],
+      "nearMisses": [
+        {
+          "id": "CATBU",
+          "name": "Kissing Brook",
+          "concise": "RIV",
+          "province": "NS"
+        }
+      ]
+    },
+    {
+      "name": "Bankrupt Lake",
+      "ja": "破産湖",
+      "category": "mood",
+      "rivals": [
+        "Broke Lake",
+        "Poverty Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Payday Lake",
+      "ja": "給料日湖",
+      "category": "people",
+      "rivals": [
+        "Broke Lake",
+        "Tax Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Navel Lake",
+      "ja": "おへそ湖",
+      "category": "body",
+      "rivals": [
+        "Guts Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Armpit Lake",
+      "ja": "わきの下湖",
+      "category": "body",
+      "rivals": [
+        "Ankle Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Snot Lake",
+      "ja": "鼻水湖",
+      "category": "body",
+      "rivals": [
+        "Eyebrow Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Burp Lake",
+      "ja": "げっぷ湖",
+      "category": "body",
+      "rivals": [
+        "Guts Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Hiccup Lake",
+      "ja": "しゃっくり湖",
+      "category": "body",
+      "rivals": [
+        "Guts Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Sneeze Lake",
+      "ja": "くしゃみ湖",
+      "category": "body",
+      "rivals": [
+        "Beard Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Wet Feet Lake",
+      "ja": "足びしょ湖",
+      "category": "body",
+      "rivals": [
+        "Toe Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Cabbage Lake",
+      "ja": "キャベツ湖",
+      "category": "food",
+      "rivals": [
+        "Turnip Lake"
+      ],
+      "nearMisses": [
+        {
+          "id": "AADJA",
+          "name": "Cabbage Harbour",
+          "concise": "BAY",
+          "province": "NL"
+        },
+        {
+          "id": "OACYL",
+          "name": "Cabbage Willows Bay",
+          "concise": "BAY",
+          "province": "NU"
+        },
+        {
+          "id": "JAQOB",
+          "name": "Cabbage Island",
+          "concise": "ISL",
+          "province": "BC"
+        }
+      ]
+    },
+    {
+      "name": "Cookie Lake",
+      "ja": "クッキー湖",
+      "category": "food",
+      "rivals": [
+        "Doughnut Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Cheese Lake",
+      "ja": "チーズ湖",
+      "category": "food",
+      "rivals": [
+        "Butter Lake"
+      ],
+      "nearMisses": [
+        {
+          "id": "ADACM",
+          "name": "Cheese Cove",
+          "concise": "BAY",
+          "province": "NL"
+        },
+        {
+          "id": "AACQB",
+          "name": "Bread and Cheese Hill",
+          "concise": "MTN",
+          "province": "NL"
+        },
+        {
+          "id": "AACPZ",
+          "name": "Bread and Cheese",
+          "concise": "UNP",
+          "province": "NL"
+        }
+      ]
+    },
+    {
+      "name": "Spaghetti Lake",
+      "ja": "スパゲッティ湖",
+      "category": "food",
+      "rivals": [
+        "Sausage Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Pizza Lake",
+      "ja": "ピザ湖",
+      "category": "food",
+      "rivals": [
+        "Pie Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Waffle Lake",
+      "ja": "ワッフル湖",
+      "category": "food",
+      "rivals": [
+        "Pancake Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Muffin Lake",
+      "ja": "マフィン湖",
+      "category": "food",
+      "rivals": [
+        "Doughnut Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Breakfast Lake",
+      "ja": "朝ごはん湖",
+      "category": "food",
+      "rivals": [
+        "Lunch Lake",
+        "Dinner Lake"
+      ],
+      "nearMisses": [
+        {
+          "id": "ABTCD",
+          "name": "Breakfast Cove",
+          "concise": "BAY",
+          "province": "NL"
+        },
+        {
+          "id": "AACQM",
+          "name": "Breakfast Point",
+          "concise": "CAPE",
+          "province": "NL"
+        },
+        {
+          "id": "CAEZI",
+          "name": "Breakfast Island",
+          "concise": "ISL",
+          "province": "NS"
+        }
+      ]
+    },
+    {
+      "name": "Supper Lake",
+      "ja": "夕ごはん湖",
+      "category": "food",
+      "rivals": [
+        "Dinner Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Brunch Lake",
+      "ja": "ブランチ湖",
+      "category": "food",
+      "rivals": [
+        "Lunch Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Leftover Lake",
+      "ja": "残り物湖",
+      "category": "food",
+      "rivals": [
+        "Porridge Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Hangover Lake",
+      "ja": "二日酔い湖",
+      "category": "drink",
+      "rivals": [
+        "Whiskey Lake",
+        "Beer Lake"
+      ],
+      "nearMisses": [
+        {
+          "id": "OAGVD",
+          "name": "Hangover Hill",
+          "concise": "MTN",
+          "province": "NU"
+        }
+      ]
+    },
+    {
+      "name": "Drunken Moose Lake",
+      "ja": "酔っぱらいムース湖",
+      "category": "drink",
+      "rivals": [
+        "Whiskey Lake",
+        "Gin Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Toilet Lake",
+      "ja": "トイレ湖",
+      "category": "stuff",
+      "rivals": [
+        "Diaper Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Underwear Lake",
+      "ja": "下着湖",
+      "category": "stuff",
+      "rivals": [
+        "Pants Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Underpants Lake",
+      "ja": "パンツ湖",
+      "category": "stuff",
+      "rivals": [
+        "Pants Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Pyjama Lake",
+      "ja": "パジャマ湖",
+      "category": "stuff",
+      "rivals": [
+        "Pillow Lake",
+        "Blanket Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Necktie Lake",
+      "ja": "ネクタイ湖",
+      "category": "stuff",
+      "rivals": [
+        "Sock Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Rubber Boot Lake",
+      "ja": "長ぐつ湖",
+      "category": "stuff",
+      "rivals": [
+        "Sock Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Teacup Lake",
+      "ja": "ティーカップ湖",
+      "category": "stuff",
+      "rivals": [
+        "Teapot Lake",
+        "Mug Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Toaster Lake",
+      "ja": "トースター湖",
+      "category": "stuff",
+      "rivals": [
+        "Frying Pan Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Fridge Lake",
+      "ja": "冷蔵庫湖",
+      "category": "stuff",
+      "rivals": [
+        "Frying Pan Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Lost Paddle Lake",
+      "ja": "なくしたパドル湖",
+      "category": "stuff",
+      "rivals": [
+        "Broken Paddle Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "No Paddle Lake",
+      "ja": "パドルなし湖",
+      "category": "stuff",
+      "rivals": [
+        "Broken Paddle Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Leaky Canoe Lake",
+      "ja": "水もれカヌー湖",
+      "category": "stuff",
+      "rivals": [
+        "Broken Paddle Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Tippy Canoe Lake",
+      "ja": "ぐらぐらカヌー湖",
+      "category": "stuff",
+      "rivals": [
+        "Broken Paddle Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Loonie Lake",
+      "ja": "1ドル硬貨湖",
+      "category": "people",
+      "rivals": [
+        "Tax Lake",
+        "Broke Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Toonie Lake",
+      "ja": "2ドル硬貨湖",
+      "category": "people",
+      "rivals": [
+        "Tax Lake",
+        "Broke Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Wednesday Lake",
+      "ja": "水曜日湖",
+      "category": "calendar",
+      "rivals": [
+        "Tuesday Lake",
+        "Friday Lake"
+      ],
+      "nearMisses": [
+        {
+          "id": "JCDMR",
+          "name": "Wednesday Mountain",
+          "concise": "MTN",
+          "province": "BC"
+        }
+      ]
+    },
+    {
+      "name": "Thursday Lake",
+      "ja": "木曜日湖",
+      "category": "calendar",
+      "rivals": [
+        "Friday Lake",
+        "Monday Lake"
+      ],
+      "nearMisses": [
+        {
+          "id": "OAKMT",
+          "name": "Cape Maundy Thursday",
+          "concise": "CAPE",
+          "province": "NU"
+        },
+        {
+          "id": "JBHWE",
+          "name": "Thursday Creek",
+          "concise": "RIV",
+          "province": "BC"
+        }
+      ]
+    },
+    {
+      "name": "Halloween Lake",
+      "ja": "ハロウィン湖",
+      "category": "calendar",
+      "rivals": [
+        "Christmas Lake",
+        "Easter Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Eggnog Lake",
+      "ja": "エッグノッグ湖",
+      "category": "calendar",
+      "rivals": [
+        "Christmas Lake",
+        "Santa Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Vacation Lake",
+      "ja": "バカンス湖",
+      "category": "calendar",
+      "rivals": [
+        "Holiday Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Overtime Lake",
+      "ja": "残業湖",
+      "category": "people",
+      "rivals": [
+        "Monday Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Homework Lake",
+      "ja": "宿題湖",
+      "category": "people",
+      "rivals": [
+        "Puzzle Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Dentist Lake",
+      "ja": "歯医者さん湖",
+      "category": "people",
+      "rivals": [
+        "Doctor Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Lawyer Lake",
+      "ja": "弁護士湖",
+      "category": "people",
+      "rivals": [
+        "Banker Lake"
+      ],
+      "nearMisses": [
+        {
+          "id": "JCKTM",
+          "name": "Lawyer Islands",
+          "concise": "ISL",
+          "province": "BC"
+        }
+      ]
+    },
+    {
+      "name": "Teacher Lake",
+      "ja": "先生湖",
+      "category": "people",
+      "rivals": [
+        "Doctor Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Nurse Lake",
+      "ja": "看護師湖",
+      "category": "people",
+      "rivals": [
+        "Doctor Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Hooray Lake",
+      "ja": "バンザイ湖",
+      "category": "fantasy",
+      "rivals": [
+        "Eureka Lake",
+        "Bingo Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Curse Lake",
+      "ja": "のろい湖",
+      "category": "fantasy",
+      "rivals": [
+        "Jinx Lake",
+        "Unlucky Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Unicorn Lake",
+      "ja": "ユニコーン湖",
+      "category": "fantasy",
+      "rivals": [
+        "Dragon Lake",
+        "Wizard Lake"
+      ],
+      "nearMisses": [
+        {
+          "id": "JCJPS",
+          "name": "Unicorn Mountain",
+          "concise": "MTN",
+          "province": "BC"
+        },
+        {
+          "id": "AAVNF",
+          "name": "Unicorn Cove",
+          "concise": "BAY",
+          "province": "NL"
+        },
+        {
+          "id": "ABYBC",
+          "name": "Unicorn Point",
+          "concise": "CAPE",
+          "province": "NL"
+        }
+      ]
+    },
+    {
+      "name": "Zombie Lake",
+      "ja": "ゾンビ湖",
+      "category": "spooky",
+      "rivals": [
+        "Dead Man Lake",
+        "Skull Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Many Fish Lake",
+      "ja": "魚いっぱい湖",
+      "category": "stuff",
+      "rivals": [
+        "Pekwachnamaykoskwaskwaypinwanik Lake"
+      ],
+      "nearMisses": []
+    },
+    {
+      "name": "Fishless Lake",
+      "ja": "魚いない湖",
+      "category": "stuff",
+      "rivals": [
+        "Pekwachnamaykoskwaskwaypinwanik Lake"
+      ],
+      "nearMisses": []
+    }
+  ],
+  "specials": [
+    {
+      "id": "series",
+      "prompt": "オンタリオ州に This Lake と That Lake、BC州に Another Lake。では Another Lake のすぐ隣にある実在の湖は？",
+      "ask": "real",
+      "options": [
+        "And Another Lake",
+        "Yet Another Lake",
+        "One More Lake",
+        "Still Another Lake"
+      ],
+      "explain": "And Another Lake は Another Lake の約450m隣。どちらも1991年12月13日に名前が決まりました。"
+    },
+    {
+      "id": "weekday",
+      "prompt": "カナダには「曜日の名前の湖」がたくさん。存在しないのはどれ？",
+      "ask": "fake",
+      "options": [
+        "Monday Lake",
+        "Tuesday Lake",
+        "Thursday Lake",
+        "Friday Lake"
+      ],
+      "explain": "月・火・金・土・日曜日湖は実在。なぜか水曜日湖と木曜日湖だけ見つかりません。"
+    },
+    {
+      "id": "greeting",
+      "prompt": "あいさつの湖。架空なのはどれ？",
+      "ask": "fake",
+      "options": [
+        "Hello Lake",
+        "Bye Lake",
+        "Farewell Lake",
+        "Goodbye Lake"
+      ],
+      "explain": "Hello も Bye も Farewell もあるのに、Goodbye Lake は登録されていません。"
+    },
+    {
+      "id": "meal",
+      "prompt": "食事の湖。実在するのはどれ？",
+      "ask": "real",
+      "options": [
+        "Breakfast Lake",
+        "Lunch Lake",
+        "Supper Lake",
+        "Brunch Lake"
+      ],
+      "explain": "Lunch Lake と Dinner Lake は実在。朝ごはんとブランチは抜きのようです。"
+    },
+    {
+      "id": "drinks",
+      "prompt": "お酒の湖。架空なのはどれ？",
+      "ask": "fake",
+      "options": [
+        "Whiskey Lake",
+        "Gin Lake",
+        "Rum Lake",
+        "Hangover Lake"
+      ],
+      "explain": "Whiskey・Gin・Beer・Rum Lake はすべて実在。二日酔い湖だけはありません。"
+    },
+    {
+      "id": "holiday",
+      "prompt": "行事の湖。架空なのはどれ？",
+      "ask": "fake",
+      "options": [
+        "Christmas Lake",
+        "Easter Lake",
+        "Valentine Lake",
+        "Halloween Lake"
+      ],
+      "explain": "クリスマス・イースター・バレンタインは実在。ハロウィン湖はありません。"
+    },
+    {
+      "id": "jobs",
+      "prompt": "職業の湖。実在するのはどれ？",
+      "ask": "real",
+      "options": [
+        "Dentist Lake",
+        "Lawyer Lake",
+        "Teacher Lake",
+        "Banker Lake"
+      ],
+      "explain": "Banker Lake と Doctor Lake は実在。歯医者・弁護士・先生の湖はありません。"
+    },
+    {
+      "id": "canadian",
+      "prompt": "カナダっぽい言葉の湖。実在するのはどれ？",
+      "ask": "real",
+      "options": [
+        "Okay Lake",
+        "Eh Lake",
+        "Thank You Lake",
+        "Loonie Lake"
+      ],
+      "explain": "Okay Lake（BC州）は実在。「eh」も1ドル硬貨「Loonie」も湖にはなっていません。"
+    },
+    {
+      "id": "laugh",
+      "prompt": "笑い声の湖。実在するのはどれ？",
+      "ask": "real",
+      "options": [
+        "Haha Lake",
+        "Hoho Lake",
+        "Hehe Lake"
+      ],
+      "explain": "Haha Lake（BC州）だけが実在します。"
+    },
+    {
+      "id": "baldwig",
+      "prompt": "オンタリオ州の Bald Lake（ハゲ湖）と Wig Lake（カツラ湖）。実在するのは？",
+      "ask": "custom",
+      "options": [
+        "両方とも実在",
+        "Bald Lake だけ実在",
+        "Wig Lake だけ実在",
+        "両方とも架空"
+      ],
+      "answerIndex": 0,
+      "refs": [
+        "Bald Lake",
+        "Wig Lake"
+      ],
+      "explain": "どちらもオンタリオ州に実在。ハゲ湖とカツラ湖が同じ州にあります。"
+    },
+    {
+      "id": "spelling",
+      "prompt": "カナダで最も長い地名とされる湖。正しい綴りはどれ？",
+      "ask": "custom",
+      "options": [
+        "Pekwachnamaykoskwaskwaypinwanik Lake",
+        "Pekwachnamaykosquaskwaypinwanik Lake",
+        "Pekwachnamaykoskwaskwaipinwanik Lake",
+        "Pekwachnemaykoskwaskwaypinwanik Lake"
+      ],
+      "answerIndex": 0,
+      "refs": [
+        "Pekwachnamaykoskwaskwaypinwanik Lake"
+      ],
+      "explain": "マニトバ州の湖。クリー語で「野生のマスを釣り針で釣る場所」という意味と伝えられます。"
+    }
+  ]
+}

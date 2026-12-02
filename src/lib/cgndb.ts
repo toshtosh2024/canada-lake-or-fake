@@ -1,0 +1,50 @@
+import { checkerName, distinctive, exactName, geonames, province, searchUrl } from './names';
+export { checkerName, distinctive, exactName };
+
+interface Item {
+  id: string;
+  name: string;
+  status: { code: string };
+  concise: { code: string };
+  province: { code: string | number };
+  latitude: number;
+  longitude: number;
+  bbox: number[];
+  decision?: string;
+}
+
+function format(item: Item) {
+  return {
+    id: item.id, name: item.name, province: province(item.province.code),
+    lat: item.latitude, lon: item.longitude, bbox: item.bbox, decision: item.decision,
+    officialUrl: geonames + '/' + encodeURIComponent(item.id) + '.html',
+    mapUrl: 'https://www.openstreetmap.org/?mlat=' + item.latitude + '&mlon=' + item.longitude,
+  };
+}
+
+type Match = ReturnType<typeof format>;
+export type CheckerResult =
+  | { ok: true; name: string; inQuiz: boolean; count: number; matches: Match[]; similar: Match[] }
+  | { ok: false; message: string };
+
+export async function checkLake(input: string, quizNames: Iterable<string> = [],
+  fetcher: typeof fetch = fetch): Promise<CheckerResult> {
+  const name = checkerName(input);
+  if (!name) return { ok: false, message: '湖名を入力してください' };
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 10_000);
+  try {
+    const response = await fetcher(searchUrl(name, 500), { signal: controller.signal });
+    if (!response.ok) throw new Error(String(response.status));
+    const { items }: { items: Item[] } = await response.json();
+    const lakes = items.filter(i => i.status.code === 'official' && i.concise.code === 'LAKE');
+    const key = exactName(name);
+    const matches = lakes.filter(i => exactName(i.name) === key);
+    const part = distinctive(name);
+    const similar = matches.length || !part ? [] : lakes.filter(i => distinctive(i.name).includes(part));
+    return { ok: true, name, inQuiz: Array.from(quizNames).some(n => exactName(n) === key),
+      count: matches.length, matches: matches.slice(0, 10).map(format), similar: similar.slice(0, 5).map(format) };
+  } catch {
+    return { ok: false, message: 'データベースに接続できませんでした。時間をおいてお試しください' };
+  } finally { clearTimeout(timer); }
+}
